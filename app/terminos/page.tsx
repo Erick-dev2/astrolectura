@@ -50,7 +50,7 @@ export default function TerminosPage() {
           <Section titulo="3. Pago único — Acceso a la lectura mensual">
             <p>
               Para acceder a la lectura astrológica personalizada del mes en curso, el usuario
-              realiza un <strong style={{ color: "#F5F0FF" }}>pago único de 0,99€</strong> (impuestos incluidos). Este pago da acceso
+              realiza un <strong style={{ color: "#F5F0FF" }}>pago único de $20 MXN</strong> (impuestos incluidos). Este pago da acceso
               inmediato e irrevocable al contenido digital generado, incluyendo la opción de
               descarga en PDF.
             </p>
@@ -64,7 +64,7 @@ export default function TerminosPage() {
           <Section titulo="4. Suscripción mensual — Acceso ilimitado">
             <p>
               Al completar el pago, el usuario acepta también la contratación de una
-              <strong style={{ color: "#F5F0FF" }}> suscripción mensual de 9,99€/mes</strong> que incluye:
+              <strong style={{ color: "#F5F0FF" }}> suscripción mensual de $199 MXN/mes</strong> que incluye:
             </p>
             <ul className="list-none space-y-2 mt-3 ml-4">
               {[
@@ -81,7 +81,7 @@ export default function TerminosPage() {
             </ul>
             <p className="mt-4">
               La suscripción comienza con un <strong style={{ color: "#F5F0FF" }}>período de prueba gratuito de 1 día</strong>.
-              Transcurrido ese período, se realizará el primer cobro de 9,99€ y, a partir de
+              Transcurrido ese período, se realizará el primer cobro de $199 MXN y, a partir de
               ahí, se renovará automáticamente cada mes en la misma fecha hasta que el usuario
               la cancele.
             </p>

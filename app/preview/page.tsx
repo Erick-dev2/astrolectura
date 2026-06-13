@@ -150,14 +150,14 @@ export default function PreviewPage() {
               disabled={cargando}
               className="btn-gold w-full py-3 text-base disabled:opacity-50"
             >
-              {cargando ? "Redirigiendo a pago..." : "Revelar mi lectura completa — 0,99€"}
+              {cargando ? "Redirigiendo al pago..." : "Revelar mi lectura completa — $20 MXN"}
             </button>
             <p className="mt-2 text-xs" style={{ color: "rgba(245,240,255,0.3)" }}>
               Pago seguro con Stripe · Al continuar aceptas los{" "}
               <a href="/terminos" target="_blank" style={{ color: "#C9A84C", textDecoration: "underline" }}>
                 términos y condiciones
               </a>
-              , incluyendo la suscripción mensual de 9,99€/mes.
+              , incluyendo la suscripción mensual de $199 MXN/mes.
             </p>
           </div>
 

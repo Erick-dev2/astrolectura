@@ -19,6 +19,7 @@ const SIGNOS = [
 export default function LandingPage() {
   const mes = getMesActual();
   const ano = getAnoActual();
+  const mesCapital = mes.charAt(0).toUpperCase() + mes.slice(1);
 
   return (
     <main className="relative min-h-screen flex flex-col">
@@ -31,34 +32,64 @@ export default function LandingPage() {
 
       {/* Hero */}
       <section className="relative z-10 flex-1 flex flex-col items-center justify-center px-4 py-16 text-center">
-        <p className="text-sm tracking-widest uppercase mb-4" style={{ color: "#C9A84C", opacity: 0.8 }}>
-          {mes} · {ano}
-        </p>
+        <div className="inline-flex items-center gap-2 mb-5 px-4 py-2 rounded-full text-xs font-semibold tracking-widest uppercase"
+          style={{ background: "rgba(201,168,76,0.12)", border: "1px solid rgba(201,168,76,0.3)", color: "#C9A84C" }}>
+          🇲🇽 {mesCapital} {ano} · Lecturas disponibles
+        </div>
 
         <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight" style={{ color: "#F5F0FF" }}>
-          ¿Qué tiene el{" "}
-          <span className="gold-gradient">universo</span>
-          <br />
-          preparado para ti?
+          El universo tiene algo<br />
+          que decirte{" "}
+          <span className="gold-gradient">este mes</span>
         </h1>
 
-        <p className="text-lg md:text-xl mb-4 max-w-lg" style={{ color: "rgba(245,240,255,0.75)" }}>
-          No es el horóscopo genérico del periódico. Es una lectura única,
-          basada en <strong>tu fecha de nacimiento exacta</strong> y en lo que
-          está pasando en tu vida ahora mismo.
+        <p className="text-lg md:text-xl mb-3 max-w-lg" style={{ color: "rgba(245,240,255,0.75)" }}>
+          Tu horóscopo personalizado basado en tu fecha de nacimiento exacta
+          y en lo que estás viviendo <strong style={{ color: "#F5F0FF" }}>ahorita</strong>.
+          No el genérico que le llega a todos los {" "}
+          <em>Escorpio de México</em>. El tuyo.
         </p>
 
-        <p className="text-3xl font-bold mb-10" style={{ color: "#C9A84C" }}>
-          Solo 1€
+        <p className="text-4xl font-bold mb-2" style={{ color: "#C9A84C" }}>
+          $20 MXN
+        </p>
+        <p className="text-sm mb-10" style={{ color: "rgba(245,240,255,0.4)" }}>
+          Pago único · Resultado inmediato · Descarga en PDF incluida
         </p>
 
         <Link href="/inicio" className="btn-gold text-lg px-10 py-4">
           Descubrir mi horóscopo →
         </Link>
 
-        <p className="mt-4 text-sm" style={{ color: "rgba(245,240,255,0.4)" }}>
-          Pago único · Sin suscripciones · Resultado inmediato
-        </p>
+        <div className="mt-6 flex items-center gap-6 flex-wrap justify-center">
+          {["🔒 Pago seguro", "⚡ Acceso inmediato", "📄 PDF incluido"].map((item) => (
+            <span key={item} className="text-sm" style={{ color: "rgba(245,240,255,0.45)" }}>{item}</span>
+          ))}
+        </div>
+      </section>
+
+      {/* Qué incluye */}
+      <section className="relative z-10 px-4 pb-12">
+        <div className="max-w-2xl mx-auto">
+          <h2 className="text-center text-xl font-semibold mb-6" style={{ color: "rgba(245,240,255,0.5)", letterSpacing: "4px", fontSize: "11px", textTransform: "uppercase" }}>
+            Tu lectura incluye
+          </h2>
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
+            {[
+              { icon: "🌌", texto: "Visión general del mes" },
+              { icon: "📅", texto: "Semana a semana" },
+              { icon: "⭐", texto: "Tu área prioritaria" },
+              { icon: "💎", texto: "Cristal recomendado" },
+              { icon: "🃏", texto: "Carta del tarot" },
+              { icon: "🔮", texto: "Consejo del universo" },
+            ].map((item) => (
+              <div key={item.texto} className="card-cosmic flex items-center gap-3 p-3">
+                <span className="text-xl">{item.icon}</span>
+                <span className="text-xs" style={{ color: "rgba(245,240,255,0.75)" }}>{item.texto}</span>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* Signos */}
@@ -67,9 +98,7 @@ export default function LandingPage() {
           {SIGNOS.map((s) => (
             <div key={s.nombre} className="card-cosmic flex flex-col items-center py-3 px-2">
               <span className="text-2xl mb-1">{s.emoji}</span>
-              <span className="text-xs" style={{ color: "rgba(245,240,255,0.6)" }}>
-                {s.nombre}
-              </span>
+              <span className="text-xs" style={{ color: "rgba(245,240,255,0.6)" }}>{s.nombre}</span>
             </div>
           ))}
         </div>
@@ -83,10 +112,10 @@ export default function LandingPage() {
           </h2>
           <div className="space-y-4">
             {[
-              { paso: "1", titulo: "Tus datos", desc: "Introduce tu nombre y fecha de nacimiento" },
-              { paso: "2", titulo: "El cuestionario", desc: "6 preguntas sobre tu momento vital actual" },
-              { paso: "3", titulo: "Pago seguro", desc: "Desbloquea tu lectura completa por solo 1€" },
-              { paso: "4", titulo: "Tu horóscopo", desc: "Recibe tu guía personalizada al instante" },
+              { paso: "1", titulo: "Tus datos", desc: "Tu nombre y fecha de nacimiento exacta" },
+              { paso: "2", titulo: "El cuestionario", desc: "6 preguntas sobre tu vida ahorita" },
+              { paso: "3", titulo: "Pago seguro", desc: "Desbloquea tu lectura completa por $20 MXN" },
+              { paso: "4", titulo: "Tu horóscopo", desc: "Lectura personalizada al instante + PDF" },
             ].map((item) => (
               <div key={item.paso} className="card-cosmic flex items-center gap-4 p-4">
                 <span
@@ -107,6 +136,12 @@ export default function LandingPage() {
             <Link href="/inicio" className="btn-gold text-lg px-10 py-4">
               Comenzar ahora →
             </Link>
+            <p className="mt-3 text-xs" style={{ color: "rgba(245,240,255,0.3)" }}>
+              Al continuar aceptas los{" "}
+              <Link href="/terminos" style={{ color: "#C9A84C", textDecoration: "underline" }}>
+                términos y condiciones
+              </Link>
+            </p>
           </div>
         </div>
       </section>
@@ -114,7 +149,8 @@ export default function LandingPage() {
       {/* Footer */}
       <footer className="relative z-10 text-center py-6 px-4 border-t" style={{ borderColor: "rgba(201,168,76,0.1)" }}>
         <p className="text-xs" style={{ color: "rgba(245,240,255,0.3)" }}>
-          © {ano} AstroLectura · Pago único de 1€ · Sin suscripciones automáticas
+          © {ano} AstroLectura · Operado por DigitalEME ·{" "}
+          <Link href="/terminos" style={{ color: "rgba(201,168,76,0.5)" }}>Términos y condiciones</Link>
         </p>
       </footer>
     </main>
