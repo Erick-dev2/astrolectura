@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --midnight: #0D1B2A;
+  --deep-purple: #1a0a2e;
+  --purple: #4A1C6C;
+  --gold: #C9A84C;
+  --gold-light: #e8c96a;
+  --nebula: #F5F0FF;
+}
+
+body {
+  background-color: var(--midnight);
+  color: var(--nebula);
+  min-height: 100vh;
+}
+
+.cosmic-bg {
+  background: radial-gradient(ellipse at top, #1a0a2e 0%, #0D1B2A 50%, #0a1520 100%);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 50%, var(--gold) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-cosmic {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  backdrop-filter: blur(12px);
+  border-radius: 1rem;
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #C9A84C 0%, #e8c96a 100%);
+  color: #0D1B2A;
+  font-weight: 700;
+  padding: 0.875rem 2rem;
+  border-radius: 9999px;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn-gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(201, 168, 76, 0.4);
+}
+
+.blur-mask {
+  filter: blur(8px);
+  user-select: none;
+  pointer-events: none;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.float-anim {
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}

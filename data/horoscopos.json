@@ -1,0 +1,602 @@
+{
+  "aries": {
+    "general": [
+      "El universo te impulsa con una energía arrolladora este mes. Marte, tu regente, está en posición de máxima potencia y todo lo que toques tendrá el sello de tu determinación. Es un momento para actuar, no para esperar. Las oportunidades no llamarán dos veces a tu puerta.",
+      "Sientes un fuego interior que no puedes ignorar. El cosmos te pide que confíes en tu instinto y des el primer paso en aquello que llevas tiempo posponiendo. Tu valentía será tu mayor aliado este mes. No hay obstáculo que pueda contra tu voluntad.",
+      "Las estrellas revelan un período de transformación poderosa para ti. Algo que estaba estancado comienza a moverse con fuerza. Tu energía natural de liderazgo brillará con más intensidad que nunca y los demás lo notarán. Prepárate para recibir reconocimiento.",
+      "Este mes el cosmos te invita a soltar lo que ya no sirve. Tu espíritu pionero encontrará nuevos caminos donde otros solo ven muros. La Luna nueva trae un ciclo de comienzos frescos especialmente diseñados para tu signo. Abraza el cambio sin miedo."
+    ],
+    "amor": [
+      "Venus ilumina tu vida amorosa con destellos de pasión renovada. Si estás en pareja, una conversación honesta abrirá puertas que llevaban tiempo cerradas. Si estás soltero/a, alguien que admirabas desde lejos podría dar el primer paso. El amor te sorprenderá cuando menos lo esperes.",
+      "Tu corazón está listo para dar más de lo que recibe, y eso es una señal de madurez emocional. Las relaciones profundas se fortalecen cuando dejas caer tus defensas. Este mes hay alguien que quiere conocerte de verdad, más allá de tu coraza de fuego.",
+      "El planeta del amor activa tu sector romántico con fuerza inusual. Las conexiones que inicies ahora tienen un potencial extraordinario. Para quienes ya tienen pareja, la chispa regresa con más intensidad. Es momento de decir lo que sientes sin filtros.",
+      "Tu energía magnética está en su punto más alto. Atraes sin esfuerzo y eso puede ser tanto una bendición como un reto. Usa esta energía para profundizar en la relación que realmente importa, no para dispersarte. La constancia en el amor traerá recompensas duraderas."
+    ],
+    "trabajo": [
+      "Marte en tu carta natal activa tu ambición profesional. Un proyecto que tenías en mente encontrará las condiciones perfectas para arrancar. Tu capacidad de decisión impresionará a quienes te rodean. No dudes en presentar esa idea que guardas en el cajón.",
+      "El cosmos conspira a tu favor en el terreno laboral. Una conversación casual podría convertirse en una oportunidad de oro. Tu determinación es tu mayor herramienta este mes: úsala con inteligencia. Los resultados llegarán más rápido de lo que imaginas.",
+      "Hay movimiento positivo en tu carrera profesional. Algo que sembraste hace tiempo comienza a dar frutos. Tu liderazgo natural se hace visible y quienes toman decisiones lo están notando. Es buen momento para pedir lo que mereces.",
+      "El universo alinea situaciones para que tu talento brille en el trabajo. Un cambio de posición o una nueva responsabilidad podría estar cerca. Tu energía emprendedora es tu sello este mes. Confía en tu capacidad para asumir nuevos desafíos."
+    ],
+    "dinero": [
+      "Mercurio favorece tus finanzas con claridad mental para tomar decisiones económicas inteligentes. Hay una oportunidad de ingresos extra que podría presentarse de forma inesperada. Evalúa bien antes de gastar y encuentra el equilibrio entre inversión y ahorro.",
+      "El área económica muestra señales de movimiento positivo. Una deuda pendiente podría resolverse pronto o llega dinero que no esperabas. El universo pide que no desperdicies esta energía de abundancia. Planifica con visión a medio plazo.",
+      "Las estrellas favorecen las negociaciones financieras este mes. Si tienes algo pendiente de cobrar o un acuerdo sin cerrar, este es el momento de activarlo. Tu instinto para los negocios está especialmente afilado. Confía en tu olfato.",
+      "Júpiter envía destellos de abundancia hacia tu signo. No es momento de gastos impulsivos, sino de inversiones inteligentes que te generen retorno. Una fuente de ingresos que parecía cerrada podría reabrirse. Mantén los ojos abiertos."
+    ],
+    "salud": [
+      "Tu cuerpo te pide movimiento y tú sabes cómo dárselo. Este mes la actividad física será tu mejor medicina para liberar la energía acumulada. Cuida especialmente la zona de cabeza y articulaciones. Un descanso reparador será tan importante como la acción.",
+      "El cosmos te recuerda que tu vitalidad es tu tesoro más preciado. Pequeños cambios en tus hábitos tendrán un impacto visible en tu bienestar. Escucha las señales de tu cuerpo sin ignorarlas. Comer con consciencia marcará una gran diferencia.",
+      "Tu energía física es alta pero debes canalizar bien esa potencia. El exceso de adrenalina puede llevarte al agotamiento si no pones límites. Incorpora momentos de calma en tu rutina. La meditación o el yoga serán aliados inesperados este mes.",
+      "Las estrellas te invitan a revisar tus rutinas de salud. Lo que funciona en el plano externo también refleja tu estado interno. Hidratación, sueño y movimiento son los tres pilares que el universo te señala este mes. Trátate con el mismo cuidado que darías a alguien que amas."
+    ],
+    "personal": [
+      "Este mes el universo te invita a mirarte desde adentro. Tu espíritu aventurero necesita también momentos de introspección para recargar. Hay una lección de vida esperándote en lo cotidiano, en esos pequeños instantes que sueles pasar de largo a toda velocidad.",
+      "Tu crecimiento personal está en plena expansión. Algo que creías limitante comienza a revelarse como tu mayor fortaleza. El cosmos te pide que confíes en el proceso aunque no veas aún el resultado final. Estás exactamente donde debes estar.",
+      "Las estrellas te impulsan a superar una creencia que te ha frenado durante demasiado tiempo. Tu valentía para enfrentar lo incómodo es lo que te distingue. Este mes encontrarás claridad sobre quién eres y hacia dónde vas realmente.",
+      "Una nueva versión de ti mismo está emergiendo. El universo te pide soltar viejas identidades que ya no te representan. Es un proceso a veces confuso, pero extraordinariamente liberador. Permite que la transformación suceda sin resistirla."
+    ],
+    "consejo": [
+      "El universo te dice: actúa primero, perfecciona después. La parálisis por análisis es tu mayor enemigo este mes.",
+      "Confía en tu primer impulso. Las estrellas indican que tu instinto está alineado con el camino correcto.",
+      "No temas ocupar el espacio que mereces. Tu presencia tiene un impacto mayor del que imaginas en quienes te rodean.",
+      "La paciencia no es tu virtud natural, pero el cosmos te recompensará si la practicas aunque sea por unos días más."
+    ],
+    "energia": [
+      "Fuego puro que transforma todo lo que toca. Esta semana eres el catalizador de cambios que otros necesitaban.",
+      "Energía de iniciadora/iniciador. El universo te coloca en el inicio de algo que tendrá larga vida.",
+      "Vibración de liderazgo y coraje. Tu presencia inspira sin que tengas que decir una sola palabra.",
+      "Impulso renovador. Llevas dentro la semilla de un nuevo ciclo que está listo para germinar."
+    ]
+  },
+  "tauro": {
+    "general": [
+      "Venus, tu planeta regente, teje una red de estabilidad y belleza a tu alrededor. Este mes trae consolidación en las áreas que más valoras. No todo lo que importa hace ruido: tu signo entiende que lo más sólido se construye en silencio y con constancia.",
+      "El universo te invita a disfrutar de lo que ya tienes antes de buscar más. Tu naturaleza sensorial está en plena efervescencia y los placeres simples de la vida te darán una satisfacción profunda. Es un mes para enraizarte, no para correr.",
+      "Las estrellas revelan un período de cosecha para ti. Lo que sembraste con paciencia comienza a dar sus frutos de forma visible. Tu determinación y tu capacidad de resistencia son reconocidas por quienes te rodean. Disfruta del mérito que te corresponde.",
+      "Este mes el cosmos te pide que revises qué tiene verdadero valor en tu vida. Tu capacidad de comprometerte con lo que importa es tu don más poderoso. Hay algo hermoso esperando ser descubierto en la calma que solo tú sabes cultivar."
+    ],
+    "amor": [
+      "Venus activa tu sector romántico con una dulzura que derrite las últimas resistencias. Si estás en pareja, es el momento de planear algo especial que reafirme el vínculo. Si estás soltero/a, alguien estable y afectuoso podría aparecer en escena más pronto de lo que piensas.",
+      "Tu lealtad y tu ternura son imanes poderosos este mes. La persona que comparte tu vida siente tu presencia como un refugio seguro. Aprovecha este ciclo para expresar con palabras lo que normalmente muestras con actos. Decirlo también alimenta el amor.",
+      "El amor llega envuelto en calma y en pequeños detalles que marcan diferencia. Eres de los signos que construyen vínculos para toda la vida, y este mes ese valor brilla con especial luz. Una conversación pendiente podría acercaros más de lo que imaginas.",
+      "Las estrellas favorecen la intimidad y la conexión profunda. No necesitas grandes gestos para demostrar lo que sientes, aunque un detalle inesperado podría hacer maravillas. Tu paciencia en el amor es tu mayor regalo para quien tiene la suerte de estar a tu lado."
+    ],
+    "trabajo": [
+      "Tu disciplina y tu sentido práctico encuentran reconocimiento profesional este mes. Un esfuerzo prolongado comenzará a mostrar resultados tangibles. No te dejes presionar por los plazos ajenos: tu ritmo, aunque firme, llega siempre a la meta.",
+      "El universo abre una puerta en tu carrera que llevaba tiempo entornada. Tu habilidad para gestionar recursos y construir con solidez será exactamente lo que se necesita en este momento. Confía en tu método aunque los demás prefieran las soluciones rápidas.",
+      "Hay estabilidad y progreso en tu panorama laboral. Una oportunidad de mayor responsabilidad económica podría presentarse. Tu criterio financiero y tu sentido del valor son activos profesionales enormes. Ponlos sobre la mesa sin modestia.",
+      "Las estrellas indican que tu trabajo constante está siendo observado por las personas correctas. No es momento de grandes cambios sino de consolidar lo construido. Tu paciencia estratégica es lo que distingue a Tauro de los demás signos."
+    ],
+    "dinero": [
+      "Venus favorece tus asuntos económicos con una estabilidad envidiable. Es buen momento para revisar tus inversiones, organizar tus finanzas o dar el paso hacia una meta económica que llevas tiempo planificando.",
+      "El universo alinea oportunidades de ingresos sólidos para ti. Tu olfato para el valor real de las cosas te protege de gastos innecesarios. Una decisión económica que tomaste antes comienza a dar rendimiento. Confía en tu instinto de seguridad.",
+      "Las estrellas indican abundancia cuando actúas con prudencia. Una propuesta económica que parecía arriesgada podría tener más fundamento de lo que pensabas. Tu capacidad para evaluar el largo plazo es tu superpoder financiero este mes.",
+      "Júpiter y Venus trabajan juntos para traerte prosperidad merecida. No es la riqueza efímera del azar, sino la del trabajo constante y bien orientado. Es buen momento para abrir un ahorro, renegociar condiciones o planificar esa inversión que tienes en mente."
+    ],
+    "salud": [
+      "Tu cuerpo valora la rutina y este mes te lo agradecerá si la respetas. Cuida especialmente la zona del cuello y la garganta. Darte pequeños placeres saludables —un buen baño, un masaje, una caminata al aire libre— será tu mejor terapia.",
+      "El cosmos te pide que escuches a tu cuerpo con más atención. La tensión acumulada puede manifestarse de forma física si no la liberas. Busca actividades que te conecten con tus sentidos: cocinar algo rico, moverte en la naturaleza, descansar de verdad.",
+      "Tu bienestar este mes depende de equilibrar el placer y el autocuidado. No todo lo que apetece es lo que el cuerpo necesita. Pequeños ajustes en alimentación y hábitos de sueño tendrán un impacto enorme en cómo te sientes y en tu nivel de energía.",
+      "Las estrellas te invitan a valorar la conexión entre tu bienestar físico y tu paz mental. Cuando tu entorno es ordenado y armonioso, tu cuerpo también lo nota. Dedica tiempo a crear ese espacio de calma que tanto necesitas y que tanta energía te da."
+    ],
+    "personal": [
+      "Este mes el universo te pregunta: ¿estás construyendo la vida que realmente quieres o la que otros esperan de ti? Tu crecimiento personal pasa por honrar tus propios valores, no los ajenos. La autenticidad es tu camino hacia la plenitud.",
+      "Hay una sabiduría profunda en tu forma de observar el mundo. Este mes esa sabiduría encontrará formas de expresarse. Confía en lo que sabes aunque no puedas explicarlo con palabras. Tu intuición terrenal raramente se equivoca.",
+      "El cosmos te invita a soltar el miedo al cambio que a veces te paraliza. La seguridad real no está en lo externo, sino en la confianza en ti mismo/a. Da un paso pequeño hacia algo que llevas tiempo deseando. Ese paso lo cambia todo.",
+      "Estás en un momento de integración personal poderoso. Lo que aprendiste en etapas difíciles se convierte ahora en fortaleza. Tauro transforma la resistencia en sabiduría, y este mes ese proceso alcanza un nivel de madurez nuevo."
+    ],
+    "consejo": [
+      "El universo te dice: la lentitud no es debilidad, es estrategia. Lo que construyes para durar, dura.",
+      "Suelta el apego a cómo deben ser las cosas. La flexibilidad este mes es la llave que abre la puerta que buscas.",
+      "Valórate antes de pedir a otros que te valoren. Tu energía es un recurso precioso: invíertela con criterio.",
+      "Date permiso para descansar sin culpa. La recuperación también es parte del camino hacia tus metas."
+    ],
+    "energia": [
+      "Energía de enraizamiento y solidez. Eres el ancla que otros necesitan este mes sin saberlo.",
+      "Vibración de abundancia tranquila. Lo que buscas está más cerca de lo que la impaciencia te deja ver.",
+      "Fuerza de construcción paciente. Cada ladrillo que colocas con cuidado forma parte de algo hermoso y duradero.",
+      "Energía sensorial y presente. El universo te pide que habites plenamente el aquí y el ahora."
+    ]
+  },
+  "geminis": {
+    "general": [
+      "Mercurio, tu planeta regente, te convierte este mes en un imán de ideas, conexiones e información. Tu mente está en su mejor momento: rápida, brillante y capaz de ver ángulos que los demás no perciben. Aprovecha este período para comunicar lo que tienes dentro.",
+      "El universo te invita a elegir. Tu naturaleza dual puede ser tu mayor fortaleza si logras unificar tus energías hacia un propósito claro. Este mes las oportunidades llegan de múltiples direcciones: tu desafío es saber cuál te lleva más lejos.",
+      "Las estrellas revelan un mes de movimiento, conversaciones reveladoras y encuentros que expanden tu perspectiva. Tu curiosidad natural te abre puertas que permanecen cerradas para otros. Escucha más de lo que hablas y descubrirás algo valioso.",
+      "Este mes el cosmos activa tu capacidad de adaptación al máximo. Los cambios que tanto te estimulan llegarán en forma de noticias, viajes cortos o giros inesperados en situaciones conocidas. Tu agilidad mental es tu mayor ventaja."
+    ],
+    "amor": [
+      "Las conversaciones son el preludio de tus amores más intensos. Este mes la conexión intelectual con alguien especial podría convertirse en algo más profundo. Si ya tienes pareja, retoma esa complicidad de cuando todo era novedad y risas.",
+      "Venus activa tu lado más encantador y comunicativo. Eres irresistible cuando te permites ser auténtico/a sin actuaciones. Este mes hay alguien que quiere conocerte de verdad, más allá de tus capas de ingenio y humor. Déjate ver.",
+      "Tu mundo amoroso se llena de matices y posibilidades. Las dudas son normales en tu signo, pero no permitas que la indecisión te prive de algo hermoso. A veces el amor no necesita lógica, solo presencia. Arriésgate un poco más de lo habitual.",
+      "El amor llega envuelto en palabras y en risas este mes. Una conexión que comenzó como amistad podría dar un giro romántico. Para quienes tienen pareja, explorar juntos algo nuevo fortalecerá el vínculo de forma sorprendente."
+    ],
+    "trabajo": [
+      "Tu mente ágil encuentra soluciones donde otros ven problemas. Este mes una idea tuya puede convertirse en el eje de un proyecto importante. No subestimes lo que se te ocurre en el momento menos esperado: anótalo todo.",
+      "El cosmos abre canales de comunicación profesional que hasta ahora estaban bloqueados. Una conversación clave, un mensaje en el momento justo o una presentación que sale mejor de lo esperado marcan un punto de inflexión en tu carrera.",
+      "Tu versatilidad profesional es tu mayor activo este mes. Donde otros se especializan, tú conectas puntos que nadie más ve. Esa visión de conjunto te posiciona como la persona que resuelve lo que parece irresoluble.",
+      "Mercurio favorece todo lo relacionado con escritura, hablar en público, negociación y medios digitales. Si alguna de estas áreas toca tu trabajo, este mes puedes alcanzar resultados extraordinarios. Tu palabra es poderosa: úsala bien."
+    ],
+    "dinero": [
+      "Tu mente analítica puede ayudarte a encontrar oportunidades económicas donde otros solo ven complejidad. Este mes conviene revisar contratos, renegociar condiciones o diversificar fuentes de ingreso. Tu creatividad financiera está en su punto más alto.",
+      "El universo te señala que la estabilidad económica requiere más foco del que tiendes a darle. Mercurio te ayuda a organizar tus finanzas con claridad si te dedicas a ello. Un pequeño ajuste en tus gastos variables tendrá un impacto sorprendente.",
+      "Puede llegarte información valiosa sobre una oportunidad económica. Tu habilidad para procesar datos rápidamente te da ventaja. Sin embargo, verifica bien antes de actuar: no todo lo que brilla en tu mente es oro en la realidad.",
+      "Las estrellas favorecen los ingresos relacionados con comunicación, formación o tecnología. Si tienes talentos en estas áreas que no has monetizado, este mes es ideal para explorar cómo hacerlo. Tu mente es tu activo más valioso."
+    ],
+    "salud": [
+      "Tu sistema nervioso es tu zona más sensible. Este mes presta atención a cómo el estrés mental se manifiesta en tu cuerpo. Técnicas de respiración, desconexión digital y sueño de calidad serán tus mejores aliados.",
+      "La variedad es oxígeno para ti, y eso incluye la forma en que cuidas tu cuerpo. Rutinas rígidas no van con tu naturaleza: busca formas creativas de moverte, comer bien y descansar que no te aburran a los dos días.",
+      "El cosmos te recuerda que una mente hiperactiva necesita momentos de silencio para funcionar bien. La meditación, aunque te cueste al inicio, puede ser transformadora para tu bienestar este mes. También cuida la zona de brazos, manos y pulmones.",
+      "Tu energía fluctúa más que la de otros signos y eso es completamente normal para ti. Aprende a identificar tus ritmos y actúa en consecuencia. Los días de baja energía son para recargar, no para frustrarse. Escucha esas señales."
+    ],
+    "personal": [
+      "Este mes el universo te invita a profundizar en lugar de saltar de tema en tema. Tu crecimiento personal más poderoso ocurre cuando eliges una dirección y la mantienes el tiempo suficiente para ver sus frutos. La constancia es tu maestro este mes.",
+      "Tienes el don de ver múltiples versiones de la realidad. Pero este mes el cosmos te pide que elijas la versión de ti mismo/a que quieres cultivar y le des toda tu atención. No todas las puertas necesitan abrirse al mismo tiempo.",
+      "La dualidad que llevas dentro no es un defecto, es una riqueza. Este mes aprenderás a integrar tus dos mitades en lugar de dejar que compitan entre sí. El resultado es una versión de ti más completa y más en paz.",
+      "Las estrellas te invitan a explorar tu mundo interior con la misma curiosidad que le dedicas al exterior. Hay respuestas esperándote ahí adentro que ningún libro ni conversación puede darte. Date el tiempo de escucharte."
+    ],
+    "consejo": [
+      "El universo te dice: menos conversaciones, más acción. Este mes la energía del hacer supera a la del planear.",
+      "Elige una cosa y dala por completa antes de empezar la siguiente. La dispersión es el único obstáculo real en tu camino.",
+      "Tu mente brillante necesita momentos de silencio para generar sus mejores ideas. Regálate ese espacio sin culpa.",
+      "Habla menos de tus proyectos y trabaja más en ellos. La discreción este mes es una forma de proteger lo que más deseas."
+    ],
+    "energia": [
+      "Energía de mensajero/a del universo. Las palabras que pronuncias este mes tienen más peso del que imaginas.",
+      "Vibración de conexión y puente. Eres el enlace entre personas, ideas y mundos que necesitan encontrarse.",
+      "Chispa intelectual en expansión. Tu mente está sintonizada con frecuencias que otros no pueden captar aún.",
+      "Energía de movimiento y adaptación. El universo te equipa para navegar los cambios con una agilidad que asombra."
+    ]
+  },
+  "cancer": {
+    "general": [
+      "La Luna, tu regente eterna, te envuelve en su ciclo de intuición y emoción profunda. Este mes tu sensibilidad es tu radar más preciso. Confía en lo que sientes aunque no puedas explicarlo con lógica: el universo te está hablando a través de tus emociones.",
+      "El cosmos activa tu mundo interior con una intensidad especial. Es tiempo de nutrir, de cuidar y de dejar que te cuiden también. Tu fortaleza no está en la dureza sino en tu capacidad de sentir profundamente sin quebrarte.",
+      "Las estrellas revelan un mes de transformación emocional significativa. Algo que llevabas tiempo procesando encuentra su lugar. Tu naturaleza protectora brilla con luz propia y las personas que te rodean lo sienten como un regalo.",
+      "Este mes el universo te invita a salir de tu caparazón con más frecuencia. Tu mundo interior es rico e infinito, pero hay conexiones externas que esperan ser cultivadas. Date permiso de ser vulnerable: es ahí donde ocurre la magia."
+    ],
+    "amor": [
+      "Tu corazón está abierto y eso es tu mayor fortaleza amorosa este mes. Las conexiones que construyes con cuidado y con tiempo tienen raíces tan profundas que nada puede derribarlas. Deja que la persona que amas vea tus capas más auténticas.",
+      "La Luna llena ilumina tu sector de relaciones con una ternura que conmueve. Si tienes pareja, un momento de conexión real —sin pantallas, sin distracciones— puede revitalizar algo que se había vuelto rutina. Si estás soltero/a, el amor se acerca desde un lugar inesperado.",
+      "Tu intuición emocional es tu mejor guía en el amor este mes. Sabes antes de que te lo digan si alguien es genuino o no. Confía en esa percepción. Un vínculo que empezó con cautela podría revelarse como algo profundo y duradero.",
+      "El universo te recuerda que merecen tanto amor como el que das. Este mes practica recibir sin sentirte en deuda. Alguien quiere cuidarte y protegerte exactamente como tú cuidas a todos los demás. Permite que suceda."
+    ],
+    "trabajo": [
+      "Tu inteligencia emocional es un activo profesional extraordinario que no siempre valoras en su justa medida. Este mes una situación laboral compleja se resolverá gracias a tu capacidad de leer a las personas y crear puentes donde otros crean muros.",
+      "El cosmos favorece proyectos relacionados con el cuidado, la nutrición, el hogar o la enseñanza. Si tu trabajo toca alguna de estas áreas, este mes será especialmente productivo. Tu vocación de servicio encuentra reconocimiento merecido.",
+      "Hay un cambio positivo gestándose en tu entorno profesional. Puede que no lo veas todavía con claridad, pero lo percibes. Confía en esa sensación y mantente atento/a. Una conversación aparentemente casual abrirá una puerta importante.",
+      "Tu tenacidad silenciosa comienza a dar resultados visibles en el trabajo. Los que subestimaron tu capacidad empezarán a revisarla. No necesitas demostrar nada: deja que los hechos hablen. El reconocimiento llega cuando menos lo buscas."
+    ],
+    "dinero": [
+      "Tu relación con el dinero está profundamente ligada a tu sensación de seguridad. Este mes el cosmos te invita a revisar esa conexión. La abundancia no es solo material: incluye la paz mental que viene de saber que estás bien encaminado/a.",
+      "El universo favorece decisiones económicas basadas en la intuición bien informada. Una oportunidad que toca tu instinto de protección familiar o personal puede ser muy rentable. Confía en lo que sientes pero verifica los datos.",
+      "Las estrellas indican movimientos positivos en tus finanzas si actúas desde la claridad y no desde el miedo. Libera la creencia de que la abundancia no es para ti: el dinero es energía, y tu energía este mes es poderosa.",
+      "Hay potencial de ingreso extra vinculado a algo que haces de forma natural y que los demás valoran mucho. No subestimes lo que te resulta fácil: para otros eso es un servicio por el que pagarían bien. Explora esa posibilidad."
+    ],
+    "salud": [
+      "Tu sistema digestivo y tu bienestar emocional están íntimamente conectados. Cuando algo te preocupa, tu cuerpo lo nota primero en el estómago. Este mes cuida lo que comes pero también lo que consumes emocionalmente: noticias, conversaciones, ambientes.",
+      "El cosmos te recuerda la importancia del descanso profundo. Tu cuerpo necesita más tiempo de recuperación del que te permites. Crea rituales nocturnos que le señalen a tu sistema nervioso que es hora de soltar el día.",
+      "El agua es tu elemento y tu medicina. Baños, natación, o simplemente estar cerca del mar o de un río te recargará de una forma que ningún suplemento puede igualar. Este mes tu salud mejora cuando te permites fluir en lugar de luchar.",
+      "Tu bienestar este mes tiene mucho que ver con el estado de tus relaciones. Los vínculos sanos te dan energía; los tóxicos te la roban. El cosmos te pide que revises con honestidad qué conexiones te nutren y cuáles te agotan."
+    ],
+    "personal": [
+      "Este mes el universo te invita a sanar algo del pasado que aún pesa. No se trata de olvidar sino de transformar esa experiencia en sabiduría. Tu proceso interno es sagrado y merece el mismo cuidado que das a todos los demás.",
+      "Tu crecimiento personal más profundo viene de aprender a poner límites desde el amor y no desde el miedo. Este mes habrá situaciones que te enseñen exactamente dónde y cómo hacerlo. Escucha esa enseñanza con gratitud.",
+      "Hay una fortaleza en ti que crece en silencio. El cosmos te recuerda que tu sensibilidad no es fragilidad: es capacidad de percepción elevada. Este mes aprenderás a honrar esa cualidad en lugar de disculparte por ella.",
+      "Las estrellas te invitan a construir una relación más tierna contigo mismo/a. La autocrítica que aplicas a tus errores sería inaceptable si la dirigieras a alguien que amas. Este mes practica hablarte con la misma compasión que ofreces a los demás."
+    ],
+    "consejo": [
+      "El universo te dice: no todo el mundo merece tu energía emocional. Aprende a elegir dónde inviertes tu corazón.",
+      "Suelta el pasado con gratitud. Lo que fue, fue. Lo que viene merece encontrarte libre y entero/a.",
+      "Date permiso de necesitar. Pedir ayuda no es debilidad: es reconocer que eres humano/a y eso es tu mayor fuerza.",
+      "Este mes cuida tu espacio interior como cuidas tu hogar. Ordena tus emociones con la misma dedicación."
+    ],
+    "energia": [
+      "Energía de protección y nutrición. Eres el refugio que muchos necesitan sin saber que lo están buscando.",
+      "Vibración lunar de intuición profunda. Tus percepciones este mes son mensajes del universo: anótalos.",
+      "Energía de sanación emocional. Lo que sanas en ti se transmite a todos los que te rodean.",
+      "Fuerza de raíces y pertenencia. Este mes recuerdas de dónde vienes y eso te da claridad sobre hacia dónde vas."
+    ]
+  },
+  "leo": {
+    "general": [
+      "El Sol, tu regente, brilla sobre ti con una intensidad que hace imposible ignorarte. Este mes tu presencia es magnética y todo lo que hagas llevará la firma de tu autenticidad. El universo te coloca en el centro del escenario: disfruta de ese lugar porque es tuyo.",
+      "Las estrellas revelan un mes de expresión creativa y reconocimiento merecido. Tu corazón generoso y tu capacidad de inspirar a otros son tus dones más poderosos. Permite que brillen sin disculpas ni cortapisas.",
+      "El cosmos activa tu lado más auténtico y poderoso. Hay algo que llevas tiempo queriendo mostrar al mundo y este mes las condiciones son perfectas para hacerlo. Tu valentía para ser visible será recompensada de formas que no imaginas.",
+      "Este mes el universo te invita a liderar desde el corazón. Tu carisma natural abre puertas, pero es tu calidez genuina lo que hace que las personas quieran quedarse. Sé el sol que ilumina sin quemar."
+    ],
+    "amor": [
+      "Tu generosidad amorosa no tiene límites este mes y eso es extraordinariamente atractivo. Si tienes pareja, un gesto grandioso o una declaración inesperada podría llevar vuestra conexión a otro nivel. Si estás soltero/a, alguien admira tu luz desde cerca sin que lo sepas todavía.",
+      "El amor llega con aplausos y admiración mutua. Buscas a alguien que te vea de verdad y este mes podrías encontrarlo. La clave es también ver a los demás con la misma atención que deseas para ti. El amor que das es el amor que recibes.",
+      "Venus y el Sol se alinean para crear momentos románticos memorables. Tu corazón está abierto y eso te hace especialmente vulnerable —en el mejor sentido de la palabra—. Permite que alguien entre en tu mundo con sus propias luces.",
+      "Este mes el universo te recuerda que los grandes amores no eclipsan: se iluminan mutuamente. Tu capacidad de hacer sentir especial a quien amas es tu superpoder romántico. Úsalo con abundancia y verás cómo regresa multiplicado."
+    ],
+    "trabajo": [
+      "El Sol ilumina tu sector profesional con una claridad y una energía que hacen que todo fluya. Tu presencia en reuniones, presentaciones o proyectos grupales es determinante. Este mes eres la persona que marca la diferencia con su actitud y su visión.",
+      "Tu creatividad y tu capacidad de motivar a otros son activos profesionales únicos. Un proyecto que requiere liderazgo y originalidad podría llegar a tus manos. No subestimes tu talento para hacer que las cosas —y las personas— brillen.",
+      "El cosmos te coloca en posición de protagonismo laboral. Algo que trabajaste en silencio durante meses recibe ahora luz y reconocimiento. Acepta los elogios con gracia: te los has ganado y saber recibirlos también es una habilidad.",
+      "Este mes hay oportunidades de expansión profesional vinculadas a tu capacidad de comunicar y de crear. Si tienes algo que mostrar o un proyecto que presentar, el momento es ahora. Tu confianza es contagiosa y eso es exactamente lo que se necesita."
+    ],
+    "dinero": [
+      "Júpiter envía destellos de abundancia hacia tu zona financiera. Tu generosidad natural tiene límites sanos este mes: da desde la abundancia, no desde el vacío. Un ingreso inesperado o el cierre de una negociación pendiente podría alegrar tus cuentas.",
+      "El universo te recuerda que el dinero fluye hacia quienes crean valor con autenticidad. Este mes hay potencial de ingresos vinculados a tu expresión creativa o a tu liderazgo. No regales tu talento: ponle precio con dignidad.",
+      "Las estrellas favorecen las finanzas si te alejas del gasto impulsivo que a veces acompaña a tu energía expansiva. Este mes ahorra primero, disfruta después. La abundancia duradera requiere también disciplina, y puedes lograrla.",
+      "Tu magnetismo natural puede traducirse en oportunidades económicas si sabes posicionarte bien. Una conexión social o un proyecto conjunto podría generar ingresos que no esperabas. Tu red de contactos vale más de lo que crees."
+    ],
+    "salud": [
+      "Tu corazón —literal y metafórico— es tu zona a proteger. Este mes cuida tu sistema cardiovascular con ejercicio regular y con gestión del estrés. Las emociones intensas, características de tu signo, también merecen espacio para procesarse.",
+      "El cosmos te recuerda que el descanso no es debilidad ni pérdida de tiempo: es combustible para seguir brillando. Tu nivel de energía es alto, pero tiene límites. Escucha cuando tu cuerpo dice basta, porque Leo a veces no lo hace hasta que ya es tarde.",
+      "Tu bienestar mejora cuando te permites jugar y crear sin objetivo. Las actividades que te dan alegría genuina tienen un impacto directo en tu salud. La risa, el baile, el arte o cualquier expresión que te libere son tu medicina este mes.",
+      "Las estrellas indican que tu vitalidad está en alza. Aprovéchala para establecer hábitos de salud que quieras mantener a largo plazo. Es más fácil sostener lo que se inicia en un momento de energía alta. Este mes es ese momento."
+    ],
+    "personal": [
+      "Este mes el universo te invita a distinguir entre brillar para los demás y brillar para ti mismo/a. El segundo tipo de luz es el que verdaderamente te alimenta. Tu crecimiento personal más profundo ocurre en los momentos de soledad honesta.",
+      "Tu grandiosidad tiene una sombra: a veces el ego eclipsa tu corazón. Este mes el cosmos te da oportunidades de elegir la generosidad sobre el orgullo. Cuando lo eliges, te vuelves aún más grande de lo que ya eres.",
+      "Las estrellas te invitan a celebrarte más y a compararte menos. Tu camino es único y tu ritmo es el correcto. La aprobación externa que a veces buscas ya la tienes dentro: solo necesitas reconocerla.",
+      "Un período de crecimiento creativo y espiritual se abre ante ti. La expresión artística, el juego consciente y la búsqueda de alegría genuina son tus portales de expansión este mes. Dale permiso a tu niño/a interior de salir a jugar."
+    ],
+    "consejo": [
+      "El universo te dice: el verdadero liderazgo sirve a los demás primero. Tu luz se multiplica cuando alumbras el camino de quien va contigo.",
+      "Baja la guardia una vez. La vulnerabilidad auténtica es la forma más valiente de ser Leo.",
+      "No necesitas el aplauso de todos para saber que eres extraordinario/a. Tu propia certeza es más que suficiente.",
+      "Este mes escucha más de lo que hablas. En el silencio de los demás hay información que vale oro."
+    ],
+    "energia": [
+      "Energía solar de liderazgo y carisma. Donde estás tú, hay luz. Este mes eso es más cierto que nunca.",
+      "Vibración de creatividad pura. Tu capacidad de generar belleza y entusiasmo es el don que el universo quiere que compartas.",
+      "Fuerza de corazón generoso. Lo que das desde el amor regresa a ti multiplicado por la energía de este mes.",
+      "Energía de reconocimiento merecido. El universo está listo para devolverte lo que invertiste con fe y con entrega."
+    ]
+  },
+  "virgo": {
+    "general": [
+      "Mercurio, tu regente, afina tu mente hasta convertirla en un instrumento de precisión extraordinaria. Este mes tu capacidad de análisis, tu atención al detalle y tu sentido del orden son exactamente lo que el universo necesita de ti. Lo que percibes como pequeño, para otros es inmenso.",
+      "Las estrellas revelan un mes de refinamiento y de puesta a punto. Algo que ha estado incompleto o imperfecto durante demasiado tiempo ahora encontrará su forma definitiva. Tu paciencia meticulosa es la que hace posible lo que a otros les parece imposible.",
+      "El cosmos activa tu vocación de servicio con renovada energía. Ayudar a que las cosas funcionen mejor —en tu trabajo, en tu hogar, en tus relaciones— te llena de una satisfacción profunda y genuina. Este mes esa satisfacción se multiplica.",
+      "Este mes el universo te invita a soltar el perfeccionismo paralizante y confiar más en tu proceso. La excelencia a la que aspiras es admirable, pero también mereces celebrar lo que ya lograste. Eres más que suficiente tal como eres ahora."
+    ],
+    "amor": [
+      "Tu amor se expresa en los detalles: recordar lo que le gusta, anticipar lo que necesita, estar presente de formas que nadie más notaría. Este mes esa forma de amar es profundamente apreciada. No necesitas grandes gestos cuando los pequeños son tan perfectos.",
+      "El cosmos favorece las conversaciones sinceras en tus relaciones amorosas. Tu mente precisa puede ayudarte a articular lo que sientes con una claridad que muy pocos logran. Úsala para acercar distancias, no para construir argumentos.",
+      "Venus activa tu sector romántico con una delicadeza que va perfecta con tu naturaleza. Si estás en pareja, prestarle atención a los pequeños rituales cotidianos puede reavivar la conexión. Si estás soltero/a, alguien inteligente y con valores sólidos podría aparecer.",
+      "Este mes el universo te recuerda que el amor también requiere que te permitas ser imperfecto/a sin castigarte. Tu pareja o la persona que te interesa no busca la perfección: busca tu autenticidad. Date permiso de ser simplemente tú."
+    ],
+    "trabajo": [
+      "Tu habilidad para organizar, analizar y mejorar sistemas es más valiosa que nunca este mes. Un proyecto complejo que nadie sabe cómo abordar tiene en ti a su mejor aliado/a. Tu metodología convierte el caos en claridad de forma casi mágica.",
+      "El cosmos reconoce tu entrega profesional y este mes esa dedicación comenzará a tener resultados concretos y visibles. No todo el trabajo que haces en silencio pasa desapercibido: hay quien lo observa y valora desde hace tiempo.",
+      "Mercurio favorece especialmente la comunicación escrita, la investigación y el análisis de datos. Si tu trabajo implica alguna de estas áreas, este mes podrías producir algo verdaderamente notable. Tu rigor intelectual marcará una diferencia real.",
+      "Las estrellas indican que es buen momento para proponer mejoras en tu entorno de trabajo. Tu visión de los procesos y tu capacidad para ver lo que falla —y cómo arreglarlo— son dones que tu empresa o equipo necesita. Comparte tu perspectiva."
+    ],
+    "dinero": [
+      "Tu sentido práctico y tu capacidad de gestión son tus mejores aliados financieros. Este mes encontrarás formas de optimizar tus gastos o de identificar una fuente de ingreso que habías pasado por alto. Tu ojo para los detalles aplica también al dinero.",
+      "El universo te señala que la seguridad económica que buscas está más cerca si confías en tu propio plan en lugar de seguir el de los demás. Tu criterio financiero es sólido: no lo subestimes por las dudas que a veces te asaltan.",
+      "Las estrellas favorecen el ahorro inteligente y las inversiones a largo plazo. Tu paciencia para construir de forma sostenida es tu mayor ventaja financiera. Este mes es un buen momento para revisar tu situación económica con calma y ajustar lo que sea necesario.",
+      "Mercurio favorece negociaciones, contratos y revisiones de acuerdos. Si tienes algo pendiente de revisar, firmar o renegociar en el plano económico, este mes la claridad mental que tendrás te ayudará a tomar la mejor decisión posible."
+    ],
+    "salud": [
+      "Tu zona a cuidar este mes es el sistema digestivo. La conexión entre lo que comes y cómo te sientes es especialmente intensa para ti. Presta atención a los alimentos que te generan malestar aunque sean los que más te gustan.",
+      "El cosmos te recuerda que la autocrítica excesiva también afecta tu salud. El estrés que genera quererte perfecto/a se acumula en el cuerpo. Este mes practica la autocompasión como medicina: es tan importante como cualquier hábito físico.",
+      "Tu atención al detalle aplicada a tu salud puede generar mejoras notables este mes. Pequeños ajustes en horarios de sueño, hidratación y movimiento diario se traducen en un bienestar tangible. Eres el signo que más puede beneficiarse de los cambios incrementales.",
+      "Las estrellas te invitan a encontrar rutinas de salud que sean eficientes y sostenibles. No necesitas planes complicados: la consistencia en lo simple es lo que funciona. Define tres hábitos clave y cúmplelos este mes sin excusas."
+    ],
+    "personal": [
+      "Este mes el universo te invita a reconocer que tu valor no está en lo que produces sino en lo que eres. Tu tendencia a medirte por tu utilidad y rendimiento merece ser cuestionada con amor. Eres valioso/a simplemente por existir.",
+      "Tu crecimiento personal más profundo este mes viene de aprender a soltar el control. No todo puede estar analizado, categorizado y previsto. Hay belleza en la imperfección y el caos que tu naturaleza a veces no te permite ver. Intenta mirarla.",
+      "Las estrellas te invitan a celebrar lo que ya has logrado antes de enfocarte en lo que falta. Tu lista de pendientes puede esperar un momento: tu lista de logros merece atención ahora mismo. Dedica tiempo a reconocer tu propio camino.",
+      "Hay una sabiduría profunda en ti que va más allá del análisis y la razón. Este mes el cosmos te invita a confiar también en esa dimensión intuitiva que sueles ignorar en favor de la lógica. Ambas partes tuyas son igualmente válidas."
+    ],
+    "consejo": [
+      "El universo te dice: hecho es mejor que perfecto. Da el paso aunque no esté todo listo.",
+      "Aprende a recibir ayuda sin verlo como debilidad. Pedir apoyo también es inteligencia aplicada.",
+      "Tu análisis es poderoso, pero a veces paraliza. Este mes confía en los datos que ya tienes y muévete.",
+      "Sé tan amable contigo mismo/a como lo eres con los demás. Mereces el mismo trato."
+    ],
+    "energia": [
+      "Energía de refinamiento y maestría. Lo que tocas mejora porque traes una atención que pocos poseen.",
+      "Vibración de servicio elevado. Tu contribución silenciosa sostiene estructuras que muchos dan por sentadas.",
+      "Fuerza de orden y claridad. En ti habita la capacidad de convertir el caos en algo funcional y hermoso.",
+      "Energía de salud y purificación. Este mes tu cuerpo y tu mente están listos para una versión más limpia y más libre."
+    ]
+  },
+  "libra": {
+    "general": [
+      "Venus, tu planeta regente, baña tu vida con armonía, belleza y el deseo de equilibrio que defines desde que naciste. Este mes tus habilidades diplomáticas y tu sentido estético son los instrumentos con los que el universo te pide que construyas.",
+      "Las estrellas revelan un mes de conexiones significativas y decisiones que llevas demasiado tiempo postergando. El cosmos te invita a elegir sin miedo: la perfecta decisión no existe, pero la decisión tomada con intención sí.",
+      "El universo activa tu capacidad de crear puentes entre mundos que parecen incompatibles. Tu talento para encontrar el punto medio donde todos pueden ganar es extraordinariamente necesario en este momento. Confía en ese don.",
+      "Este mes el cosmos te recuerda que no siempre puedes complacer a todos, y que intentarlo te agota. Tu felicidad también merece estar en la ecuación. Practicar la honestidad sobre lo que necesitas es el mayor acto de valentia que puedes hacer ahora."
+    ],
+    "amor": [
+      "Venus en tu signo crea una atmósfera romántica irresistible. Si tienes pareja, la complicidad y el disfrute compartido están en su punto más alto. Si estás soltero/a, tu magnetismo natural atrae sin esfuerzo: lo difícil será elegir.",
+      "El amor y la amistad se entrelazan de formas hermosas este mes. Una conexión que ya tienes podría profundizarse de forma natural e inesperada. No fuerces los tiempos: deja que el vínculo encuentre su propio ritmo.",
+      "Tu necesidad de armonía en el amor es completamente legítima. Este mes el cosmos te invita a comunicar con claridad lo que necesitas en una relación en lugar de esperar que lo adivinen. Pedir también es un acto de amor.",
+      "Las estrellas favorecen las relaciones basadas en el respeto mutuo, la inteligencia compartida y la belleza de lo cotidiano. Si tu relación actual tiene estos ingredientes, este mes los verás brillar. Si no los tiene, el universo te dará señales claras."
+    ],
+    "trabajo": [
+      "Tu habilidad para mediar, negociar y crear consenso es tu mayor activo profesional este mes. Donde otros crean conflictos, tú construyes acuerdos. Esa capacidad tiene un valor enorme y este mes alguien en posición de influencia lo reconocerá.",
+      "El cosmos favorece proyectos relacionados con el arte, el diseño, la comunicación o las relaciones. Si tu trabajo toca alguna de estas áreas, este mes fluirá con una facilidad que te sorprenderá. Tu sentido estético es una herramienta de trabajo poderosa.",
+      "Una decisión profesional que llevas tiempo evitando necesita una respuesta este mes. El universo te asegura que tienes más información de la que crees para tomarla. Confía en tu capacidad de evaluar y actúa.",
+      "Tu red de contactos y tu capacidad de relacionarte con personas muy diversas se convierten en puentes profesionales este mes. Una conversación, una recomendación o una colaboración inesperada puede cambiar el panorama de tu carrera."
+    ],
+    "dinero": [
+      "Tu tendencia a gastar en belleza y en experiencias que crean armonía puede ser gestionada con más intención este mes. El universo te invita a disfrutar con conciencia: puedes tener lo que deseas si te organizas con tu estilo natural de elegancia.",
+      "Las estrellas favorecen los acuerdos económicos y las negociaciones este mes. Tu habilidad para llegar a términos que satisfagan a ambas partes te da una ventaja real. Una negociación pendiente podría resolverse de forma muy favorable.",
+      "Mercurio y Venus colaboran para atraer oportunidades económicas a través de tus relaciones personales. Una recomendación, una colaboración o un cliente llegado a través de alguien de confianza podría ser la fuente de un ingreso importante.",
+      "El cosmos te recuerda que la abundancia requiere también decisión. La indecisión financiera tiene un coste real: el de las oportunidades que se escapan mientras sopesas interminablemente. Este mes elige con la información que tienes ahora."
+    ],
+    "salud": [
+      "Tu zona a cuidar este mes son los riñones y el equilibrio hídrico. Bebe más agua de lo que crees necesario y cuida la calidad de lo que ingieres. Tu cuerpo refleja inmediatamente el equilibrio —o desequilibrio— de tu entorno emocional.",
+      "El cosmos te recuerda que el estrés de la indecisión tiene un impacto físico real. Cuando llevas demasiado tiempo sin cerrar algo, tu cuerpo lo paga. Resolver una situación pendiente este mes será también un acto de salud.",
+      "Tu bienestar mejora exponencialmente cuando tu entorno es armonioso. Dedica tiempo a ordenar y embellecer tu espacio personal: el impacto en tu estado de ánimo y tu energía será inmediato y notable.",
+      "Las estrellas te invitan a equilibrar el movimiento y el descanso. Eres de los signos que puede disfrutar del ejercicio cuando lo hace de una forma que también sea estéticamente placentera: baile, yoga, natación, senderismo por lugares bonitos."
+    ],
+    "personal": [
+      "Este mes el universo te invita a honrar tu propia opinión antes de buscar la validación de los demás. Tu crecimiento personal más significativo ocurre cuando confías en tu propio juicio aunque te genere incomodidad.",
+      "La armonía que buscas en el exterior primero debe encontrarse en tu interior. Este mes el cosmos te pide que trabajes la paz interna: esa sensación de estar bien contigo mismo/a aunque nada esté perfectamente resuelto.",
+      "Las estrellas te invitan a abrazar la paradoja: puedes ser completamente tú mismo/a y también relacionarte profundamente con otros. No tienes que sacrificar uno por el otro. Esa es la lección de Libra y este mes está especialmente disponible para ti.",
+      "Tu belleza interior —tu sentido de la justicia, tu capacidad de escucha, tu necesidad de armonía— merece ser vista y honrada. No te minimices para que otros se sientan más cómodos. Ocupa el espacio que te corresponde."
+    ],
+    "consejo": [
+      "El universo te dice: decidir mal es mejor que no decidir. La acción imperfecta supera siempre a la parálisis perfecta.",
+      "Deja de pedir permiso para ser quién eres. Tu autenticidad no necesita la aprobación de nadie.",
+      "El equilibrio no significa que todo sea igual: significa que lo que importa recibe la atención que merece.",
+      "Este mes di que no a algo. Cada no que dices con honestidad es un sí que te das a ti mismo/a."
+    ],
+    "energia": [
+      "Energía de diplomacia y construcción de puentes. Donde estás tú, los conflictos encuentran resolución.",
+      "Vibración de belleza y armonía consciente. Tu presencia eleva la calidad de cualquier espacio o situación.",
+      "Fuerza de justicia y equilibrio. El universo te utiliza como instrumento de rectitud y de equidad.",
+      "Energía de decisión elegante. Este mes aprendes que elegir también es una forma de amor hacia ti mismo/a."
+    ]
+  },
+  "escorpio": {
+    "general": [
+      "Plutón activa las profundidades de tu ser con una intensidad que solo los fuertes pueden sostener, y tú eres exactamente eso. Este mes la transformación es el tema central. Algo muere para que algo mejor pueda nacer. No resistas el proceso.",
+      "Las estrellas revelan un mes de poder personal en su máxima expresión. Tu capacidad de ver lo que está oculto, de percibir la verdad bajo las apariencias, te da una ventaja que ningún otro signo posee. Úsala con sabiduría.",
+      "El cosmos te invita a un viaje hacia tus propias profundidades. Lo que encuentres ahí —tanto lo luminoso como lo oscuro— es exactamente lo que necesitas integrar ahora. Tu valentía para mirarte sin filtros es tu mayor fortaleza.",
+      "Este mes el universo te pide que sueltes lo que llevas aferrado con demasiada fuerza. La transformación que deseas requiere espacio, y ese espacio lo creas soltando. El fénix no puede renacer si no permite primero que las cenizas caigan."
+    ],
+    "amor": [
+      "Tu intensidad amorosa no tiene parangón en el zodíaco. Este mes esa profundidad puede crear un nivel de intimidad que muy pocos experimentan. Si tienes pareja, una conversación honesta sobre lo que realmente deseas podría cambiarlo todo.",
+      "El amor para ti no es superficial y este mes el universo te manda a alguien que lo comprende. Las conexiones profundas, las que trascienden lo físico, están activadas con fuerza inusual. Permítete ser visto/a en tu totalidad.",
+      "Plutón activa tu sector romántico con una energía de renovación poderosa. Algo en tu vida amorosa está listo para transformarse: puede ser la forma en que amas, lo que buscas o el nivel de apertura que te permites. Abraza ese cambio.",
+      "Tu magnetismo está en su punto más alto. Pero recuerda que la verdadera conexión no se conquista ni se controla: se construye con confianza mutua. Este mes practica la vulnerabilidad controlada y verás cómo el amor responde."
+    ],
+    "trabajo": [
+      "Tu instinto para detectar lo que está oculto bajo la superficie es tu ventaja estratégica este mes. Una situación laboral que parecía complicada se vuelve transparente a tus ojos. Tu análisis profundo es el que marca la diferencia.",
+      "El cosmos favorece los proyectos que requieren investigación, estrategia o transformación de estructuras. Si tu trabajo implica alguno de estos elementos, este mes producirás resultados que superarán las expectativas propias y ajenas.",
+      "Tu determinación silenciosa está llegando a donde se toman las decisiones. El reconocimiento que mereces puede llegar de formas inesperadas este mes. No subestimes el impacto que has tenido: las personas en las que confías lo saben.",
+      "Hay un movimiento de poder en tu entorno profesional. Tu capacidad para navegar dinámicas complejas con inteligencia emocional y visión estratégica te posiciona mejor de lo que crees. Mantén los ojos abiertos y la boca cerrada por ahora."
+    ],
+    "dinero": [
+      "Tu intuición financiera está especialmente afilada este mes. Confía en esa sensación visceral cuando algo no cuadra en un acuerdo o inversión. Tu instinto de supervivencia económica raramente se equivoca cuando le das espacio para hablar.",
+      "El universo favorece las transformaciones financieras profundas: cancelar deudas, renegociar condiciones o deshacerte de lo que ya no genera valor. Liberar ese peso económico te dará una energía nueva y un poder mayor sobre tus finanzas.",
+      "Las estrellas indican que hay recursos ocultos o subutilizados en tu entorno financiero. Con tu ojo perspicaz, este mes podrías identificar una fuente de ingresos que estaba justo delante de ti sin que la vieras.",
+      "Plutón favorece las inversiones transformadoras: aquellas que cambian fundamentalmente tu situación económica a largo plazo. No te conformes con soluciones superficiales cuando puedes construir algo que dure décadas."
+    ],
+    "salud": [
+      "Tu zona a cuidar este mes son los órganos reproductivos y el sistema de eliminación. Lo que retienes —emocional y físicamente— afecta directamente tu bienestar. Practica la liberación en todos los niveles.",
+      "El cosmos te recuerda que la intensidad emocional característica de tu signo requiere válvulas de escape regulares. El ejercicio físico intenso, la escritura profunda o la terapia son formas de liberar lo que de otro modo se instala en el cuerpo.",
+      "Tu capacidad de transformación se aplica también a tu salud. Hábitos que sabes que no te sirven pueden ser eliminados de raíz este mes con una determinación que pocos signos pueden igualar. Cuando Escorpio decide cambiar algo, lo cambia.",
+      "Las estrellas te invitan a revisar tu relación con el descanso profundo. La regeneración que necesitas va más allá del sueño: incluye momentos de silencio, de quietud y de contacto con lo que más te alimenta a nivel del alma."
+    ],
+    "personal": [
+      "Este mes el universo te invita a transformar tu mayor sombra en tu mayor fortaleza. Aquello que más temes de ti mismo/a es también donde reside tu poder más extraordinario. Mírate sin miedo y encontrarás un tesoro.",
+      "Tu crecimiento personal más profundo viene de aprender a confiar más y a controlar menos. La vulnerabilidad que tanto evitas es la puerta de entrada a los vínculos y las experiencias que más deseas. Atrévete a abrirla.",
+      "Las estrellas te invitan a perdonar lo imperdonable —en otros y en ti mismo/a—. No por ellos, sino porque el peso de lo que guardas te impide avanzar. La liberación que viene después es proporcional al coraje que requiere.",
+      "Hay una versión de ti que está lista para emerger. Más libre, más ligera y más poderosa que la actual. El proceso de llegar a ella puede ser incómodo, pero Escorpio es el único signo del zodíaco que puede realmente morir y renacer. Confía."
+    ],
+    "consejo": [
+      "El universo te dice: suelta el control y descubrirás que el flujo te lleva exactamente donde necesitas estar.",
+      "No todo requiere tu análisis profundo. A veces las cosas son exactamente lo que parecen. Descansa.",
+      "Tu mayor poder no es la intensidad: es la transformación consciente. Úsalo este mes con intención.",
+      "Perdona algo. No porque lo merezcan, sino porque tú mereces la libertad que ese perdón te da."
+    ],
+    "energia": [
+      "Energía de phoenix en pleno vuelo. Lo que estás dejando atrás está preparando espacio para algo extraordinario.",
+      "Vibración de poder alquímico. Tienes la capacidad de transformar el plomo en oro en cualquier área de tu vida.",
+      "Fuerza de profundidad y verdad. En ti habita la capacidad de ver —y de decir— lo que otros no se atreven a mirar.",
+      "Energía de regeneración total. Este mes marcas un antes y un después en tu historia personal."
+    ]
+  },
+  "sagitario": {
+    "general": [
+      "Júpiter, tu regente expansivo, abre horizontes que hace unas semanas parecían inalcanzables. Este mes tu sed de libertad, de conocimiento y de experiencias nuevas tiene el viento a favor. El universo te dice: muévete, explora, atrévete.",
+      "Las estrellas revelan un mes de expansión en todos los sentidos. Tu optimismo natural actúa como un imán que atrae oportunidades, personas interesantes y sincronicidades que otros llamarían suerte. El secreto es tu actitud ante la vida.",
+      "El cosmos activa tu vocación de aventurero/a con energía inusual. Algo que has estado esperando —una señal, una oportunidad, una puerta abierta— finalmente aparece. Tu instinto te dirá qué hacer: confía en él.",
+      "Este mes el universo te invita a profundizar en lugar de solo expandir. Tu tendencia a buscar lo nuevo puede hacerte perder de vista lo valioso que ya tienes. El equilibrio entre la exploración y el arraigo es tu lección de este mes."
+    ],
+    "amor": [
+      "El amor para Sagitario es aventura, expansión y libertad. Este mes el universo te ofrece una conexión que satisface todo eso sin pedir que renuncies a quien eres. Si tienes pareja, planear algo nuevo juntos revitalizará el vínculo de forma poderosa.",
+      "Tu honestidad brutal puede ser tu mayor regalo amoroso cuando la acompañas de sensibilidad. Este mes el cosmos te invita a decir la verdad de tu corazón de una forma que abra puertas en lugar de cerrarlas.",
+      "Júpiter activa tu sector romántico con una energía de posibilidades infinitas. Si estás soltero/a, alguien de otro mundo —literal o metafórico— podría cruzar tu camino. Si tienes pareja, la conexión intelectual y espiritual se fortalece.",
+      "Las estrellas te recuerdan que el amor más profundo también requiere raíces. Tu signo puede amar con libertad Y con profundidad al mismo tiempo: no son excluyentes. Este mes tienes la oportunidad de demostrártelo."
+    ],
+    "trabajo": [
+      "Tu visión de futuro y tu capacidad de inspirar a los demás son extraordinariamente valiosas este mes. Un proyecto que requiere entusiasmo, creatividad y pensamiento estratégico necesita exactamente lo que tú ofreces. No te contengas.",
+      "El cosmos favorece todo lo relacionado con la educación, los viajes, la publicación y la expansión de mercados. Si tu trabajo toca alguna de estas áreas, este mes podrías lograr un avance significativo que cambie la dirección de tu carrera.",
+      "Tu optimismo laboral es contagioso y eso tiene un valor profesional enorme. Eres la persona que ve posibilidades donde otros ven obstáculos, y eso en un equipo de trabajo es incalculable. Asegúrate de que las personas correctas lo saben.",
+      "Júpiter te abre puertas en el plano profesional que quizás no esperabas. Una oportunidad en el extranjero, una colaboración internacional o un proyecto de mayor envergadura podría materializarse. Mantén los ojos bien abiertos."
+    ],
+    "dinero": [
+      "Júpiter es el planeta de la abundancia y está de tu parte este mes. Las oportunidades económicas pueden llegar desde direcciones inesperadas: viajes, contactos internacionales o proyectos de largo alcance. Tu visión global es tu activo financiero.",
+      "Tu tendencia a gastar con entusiasmo en experiencias puede equilibrarse este mes con una planificación simple pero efectiva. El universo te asegura que puedes tener aventuras Y estabilidad económica: no tienes que elegir solo uno.",
+      "Las estrellas favorecen los ingresos vinculados a tu conocimiento, tu experiencia o tu capacidad de enseñar. Si tienes algo que compartir con el mundo, este mes es el momento de monetizarlo. Tu sabiduría tiene un valor real.",
+      "El cosmos te recuerda que la abundancia también requiere honrar lo que ya tienes. Antes de buscar más, aprecia lo que el universo ya ha puesto en tus manos. Esa gratitud activa más flujo de lo que cualquier estrategia puede hacer."
+    ],
+    "salud": [
+      "Tu zona a cuidar este mes son los muslos, caderas y el hígado. El exceso en cualquier dirección —comida, actividad, preocupaciones— es el patrón a evitar. Tu naturaleza expansiva necesita también momentos de contención.",
+      "El movimiento es tu medicina natural. Este mes cualquier actividad física al aire libre te recargará de una energía que ninguna otra cosa puede darte. Caminar, correr, explorar nuevos senderos: todo eso es salud para Sagitario.",
+      "El cosmos te recuerda que tu cuerpo también necesita dirección y estructura. No todo puede ser improvisación. Crear un hábito de salud mínimo y sostenerlo —aunque sea pequeño— tendrá más impacto que los grandes planes que duran tres días.",
+      "Tu bienestar mental mejora cuando tu mente tiene nuevas ideas con las que trabajar. Leer, aprender, explorar conceptos nuevos son formas de salud mental para Sagitario tan importantes como el ejercicio físico. Aliméntalas con intención."
+    ],
+    "personal": [
+      "Este mes el universo te invita a convertir tu búsqueda exterior en una exploración interior. La sabiduría que persigues en libros, viajes y maestros también vive en ti. Date el tiempo de escucharte a ese nivel profundo.",
+      "Tu crecimiento personal más poderoso viene de completar lo que empezaste. Tu signo brilla en los comienzos, pero este mes el cosmos te pide que llegues hasta el final de algo. Esa disciplina te llenará de una satisfacción completamente nueva.",
+      "Las estrellas te invitan a conectar tu filosofía de vida con tus acciones cotidianas. No basta con creer en la libertad: hay que vivirla de forma coherente. No basta con buscar la verdad: hay que actuar desde ella. Ese es el siguiente nivel.",
+      "Hay una expansión espiritual disponible para ti este mes que va más allá de lo intelectual. El cosmos te invita a una experiencia de conexión profunda con algo mayor que tu ego. Puede llegar a través de la naturaleza, la meditación, el arte o un encuentro inesperado."
+    ],
+    "consejo": [
+      "El universo te dice: termina algo antes de empezar lo siguiente. La potencia de Sagitario multiplica cuando se concentra.",
+      "No toda verdad necesita ser dicha en voz alta. Practica la diplomacia sin perder tu honestidad esencial.",
+      "El destino que buscas también te está buscando. A veces la acción más poderosa es esperar y confiar.",
+      "Invierte en conocimiento este mes. Lo que aprendes ahora se convierte en la ventaja que marcará diferencia mañana."
+    ],
+    "energia": [
+      "Energía de arquero/a con el arco tensado. Tu intención está clara y el universo prepara el blanco.",
+      "Vibración de explorador/a de fronteras. Donde otros ven el límite, tú ves el inicio del territorio siguiente.",
+      "Fuerza de fuego filosófico. Tus ideas este mes tienen el poder de cambiar perspectivas y abrir mentes.",
+      "Energía de abundancia en expansión. Júpiter te sopla a favor: navega con las velas desplegadas."
+    ]
+  },
+  "capricornio": {
+    "general": [
+      "Saturno, tu regente, te otorga este mes una claridad de propósito que pocos signos pueden alcanzar. Sabes lo que quieres, sabes cómo construirlo y tienes la disciplina para hacerlo. El universo acompaña a quienes se comprenden a sí mismos tan bien.",
+      "Las estrellas revelan un mes de consolidación y reconocimiento. Lo que construiste con paciencia y rigor comienza a tener la solidez que buscabas. Los resultados no llegan de golpe para Capricornio: llegan para quedarse.",
+      "El cosmos activa tu ambición con una energía renovada. Hay un objetivo que llevas persiguiendo durante mucho tiempo y este mes los astros alinean condiciones favorables para que des un salto significativo. No lo pierdas de vista.",
+      "Este mes el universo te invita a revisar si estás subiendo la montaña correcta. Tu determinación es extraordinaria, pero aplicada en la dirección que realmente te importa, se vuelve imparable. ¿Qué es lo que quieres en el fondo?"
+    ],
+    "amor": [
+      "Tu forma de amar es profunda, leal y construida para durar. Este mes el universo te recuerda que también mereces recibir esa misma calidad de amor. No aceptes vínculos a medias cuando tu corazón tiene capacidad para todo.",
+      "El amor para Capricornio requiere confianza y tiempo: dos cosas que este mes el cosmos está dispuesto a ofrecerte si te permites abrirte. Una relación puede profundizarse de forma significativa si das ese paso de vulnerabilidad.",
+      "Saturno favorece los compromisos serios y duraderos. Si hay una conversación sobre el futuro de tu relación que llevas tiempo evitando, este mes tienes la claridad y la madurez para tenerla. El amor real se fortalece con la honestidad.",
+      "Las estrellas te recuerdan que el trabajo y el amor no tienen por qué competir. Este mes puedes encontrar el equilibrio si decides poner el mismo nivel de intención en tus relaciones personales que en tus metas profesionales."
+    ],
+    "trabajo": [
+      "Saturno en tu carta natal convierte este mes en una cima profesional que llevas tiempo escalando. Un logro significativo, un reconocimiento merecido o una nueva responsabilidad podría materializarse. Tu excelencia no pasa desapercibida.",
+      "Tu capacidad de planificación a largo plazo y tu resistencia ante las dificultades son exactamente lo que un proyecto complejo necesita ahora. El cosmos te coloca en la posición correcta en el momento correcto. Confía en el proceso.",
+      "El universo te señala que es momento de presentar resultados. Todo el trabajo previo que hiciste en silencio y con dedicación tiene ahora una audiencia receptiva. No seas modesto/a: deja que tus logros hablen con la claridad que merecen.",
+      "Hay movimiento ascendente en tu carrera. Puede ser gradual, como corresponde a tu signo, pero es sólido y sostenible. Una puerta que parecía cerrada comienza a entreabrirse. Tu persistencia es lo que la está abriendo."
+    ],
+    "dinero": [
+      "Saturno y Júpiter colaboran para traerte estabilidad y crecimiento económico medido pero real. Tu disciplina financiera tiene recompensa este mes. Un objetivo de ahorro o de inversión podría alcanzarse antes de lo esperado.",
+      "El universo reconoce tu trabajo constante con abundancia proporcional. No es el golpe de suerte que otros esperan: es el retorno justo de lo que has sembrado con esfuerzo. Reconoce ese mérito y recibe sin culpa.",
+      "Las estrellas favorecen las inversiones sólidas y a largo plazo. Tu instinto para identificar valor real en medio del ruido es una habilidad financiera excepcional. Este mes úsala para tomar una decisión económica que hayas estado evaluando.",
+      "Tu zona financiera muestra potencial de crecimiento si te permites tomar un riesgo calculado. No tienes que apostar todo, pero mantenerte siempre en terreno seguro también tiene un coste: el de las oportunidades no aprovechadas."
+    ],
+    "salud": [
+      "Tu zona a cuidar este mes son los huesos, articulaciones y la piel, especialmente las rodillas. El estrés crónico de las altas expectativas que te impones se manifiesta en estas áreas. Date permiso de bajar el ritmo de vez en cuando.",
+      "El cosmos te recuerda que la ambición sin descanso tiene un coste físico real. Programar el descanso con la misma disciplina con la que programas tus metas es la clave. No es debilidad: es mantenimiento del sistema que te lleva a la cima.",
+      "Tu bienestar mejora cuando te permites celebrar los logros pequeños en lugar de devalorizarlos por comparación con el objetivo final. Cada paso de la montaña tiene su propio mérito. Aprecia donde estás mientras sigues subiendo.",
+      "Las estrellas te invitan a incorporar actividad física que sea también placentera. El movimiento no tiene que ser otro objetivo a cumplir: puede ser algo que genuinamente disfrutes. Tu cuerpo te lo agradecerá con energía renovada."
+    ],
+    "personal": [
+      "Este mes el universo te invita a preguntarte si las metas que persigues son realmente tuyas o son las que otros esperan de ti. Tu crecimiento personal más auténtico comienza cuando eliges desde tu propia escala de valores.",
+      "Tu sentido del deber es admirable pero puede convertirse en una prisión si no lo equilibras con permiso para ser humano/a. Este mes el cosmos te pide que te permitas un error, una pausa o un cambio de dirección sin que eso signifique fracaso.",
+      "Las estrellas te invitan a integrar la dimensión lúdica en tu vida. No todo tiene que tener propósito productivo. Permitirte momentos de juego y de ligereza no te hace menos serio/a: te hace más completo/a.",
+      "Hay una sabiduría acumulada en ti que supera con creces tu edad cronológica. Este mes el cosmos te invita a compartirla, a enseñar desde tu experiencia y a reconocer que guiar a otros también es una forma poderosa de crecer."
+    ],
+    "consejo": [
+      "El universo te dice: date permiso de llegar a la cima a tu propio ritmo. No hay un cronograma cósmico que debas cumplir.",
+      "El descanso no es el opuesto del éxito: es parte del proceso. Intégralo sin culpa.",
+      "Muestra más de lo que sientes. Tu calidez interior merece expresarse, no solo tu competencia.",
+      "Celebra el camino, no solo la meta. Cada piedra que pusiste para llegar aquí merece reconocimiento."
+    ],
+    "energia": [
+      "Energía de constructor/a de legados. Lo que haces ahora tiene un impacto que se extiende mucho más allá de lo que puedes ver.",
+      "Vibración de excelencia sostenida. Tu consistencia es tu firma y este mes el universo la reconoce.",
+      "Fuerza de montaña: inamovible, imponente y de una belleza que solo se aprecia desde lejos.",
+      "Energía de maestro/a del tiempo. Tu capacidad de jugar al largo plazo es tu ventaja más poderosa."
+    ]
+  },
+  "acuario": {
+    "general": [
+      "Urano, tu planeta regente, te sacude con una energía de innovación y ruptura que te resulta tan familiar como el aire que respiras. Este mes el cambio no te asusta: te estimula. El universo te coloca en la vanguardia de algo nuevo y necesario.",
+      "Las estrellas revelan un mes de visión colectiva y pensamiento original. Tu capacidad de ver el futuro antes de que llegue es un don que el mundo necesita ahora más que nunca. Comparte tu perspectiva sin disculparte por ser diferente.",
+      "El cosmos activa tu espíritu rebelde y tu amor por la libertad. Algo que sentía como una cadena comienza a aflojarse. El universo te devuelve espacio para ser exactamente quien eres, sin las limitaciones que otros impusieron.",
+      "Este mes el universo te invita a equilibrar tu visión del gran cuadro con la atención a lo cercano. Tu mente viaja al futuro con facilidad, pero las personas que te importan viven en el presente. Vuelve a ellas a veces."
+    ],
+    "amor": [
+      "El amor para Acuario es conexión mental, libertad compartida y el respeto mutuo por la individualidad. Este mes el universo te ofrece exactamente eso en una conexión que no pedirá que renuncies a quien eres.",
+      "Tu singularidad es lo más atractivo de ti, aunque a veces lo olvides. Este mes alguien en tu vida reconoce eso con una claridad que puede sorprenderte. Permítete ser visto/a en tu totalidad, incluyendo las partes que te parecen raras.",
+      "Urano activa tu sector romántico con giros inesperados que son exactamente lo que tu espíritu necesita. Si tienes pareja, algo nuevo que exploréis juntos puede revitalizar el vínculo de formas sorprendentes. Si estás soltero/a, el amor llega de donde menos imaginas.",
+      "Las estrellas te recuerdan que la intimidad emocional también es parte del amor, no solo la afinidad intelectual. Este mes practica estar presente emocionalmente: es el regalo más inesperado que puedes hacerle a alguien que te importa."
+    ],
+    "trabajo": [
+      "Tu pensamiento innovador y tu capacidad de ver soluciones que nadie más considera son activos laborales extraordinarios este mes. Un problema que tiene a todo tu equipo bloqueado tiene una respuesta que solo tú puedes ver. Compártela.",
+      "El cosmos favorece los proyectos tecnológicos, sociales o de vanguardia. Si tu trabajo implica innovación, cambio de sistemas o pensamiento fuera de lo convencional, este mes es tu momento de brillar con luz propia.",
+      "Una red de contactos inesperada o una colaboración con alguien de un campo completamente diferente podría abrir una puerta profesional importante. Tu capacidad de conectar mundos distintos es tu superpoder laboral este mes.",
+      "El universo te recuerda que las ideas brillantes necesitan también ejecución. Tu genialidad conceptual es innegable, pero este mes el cosmos te pide que también pongas energía en la implementación. El detalle importa tanto como la visión."
+    ],
+    "dinero": [
+      "Urano trae oportunidades económicas de formas inesperadas y poco convencionales. Una idea que considerabas demasiado adelantada a su tiempo podría encontrar ahora el mercado receptivo que necesitaba. Tu originalidad tiene valor de mercado.",
+      "El universo te invita a revisar tu relación con el dinero desde una perspectiva más libre. Acuario a veces tiene una relación ambivalente con las finanzas: ni muy apegado ni muy organizado. Este mes un poco más de estructura financiera te dará más libertad, no menos.",
+      "Las estrellas favorecen los ingresos vinculados a la tecnología, la innovación o el activismo. Si tienes habilidades en estas áreas que no has monetizado, el cosmos te pregunta por qué no. Tu visión también puede ser un negocio.",
+      "Una oportunidad económica colaborativa —proyecto grupal, cooperativa, empresa colectiva— podría ser más lucrativa de lo que esperabas. Tu capacidad de trabajar en red es una ventaja financiera que este mes el universo quiere que explores."
+    ],
+    "salud": [
+      "Tu zona a cuidar este mes son el sistema circulatorio, los tobillos y el sistema nervioso. La sobreestimulación mental que caracteriza a Acuario puede manifestarse en tensión y agotamiento si no le das al sistema nervioso sus pausas necesarias.",
+      "El cosmos te recuerda que tu cerebro es tu órgano más exigido y el que más descuido necesita de vez en cuando. La desconexión digital programada, los espacios de silencio y el contacto con la naturaleza son medicinas específicas para tu tipo de mente.",
+      "Tu bienestar mejora cuando encuentras comunidad con personas que te entienden de verdad. El aislamiento intelectual —sentirte diferente o incomprendido/a— tiene un impacto real en tu salud. Busca tu tribu: existen y te están esperando.",
+      "Las estrellas te invitan a cuidar tu cuerpo con la misma creatividad con la que abordas todo lo demás. Rutinas poco convencionales de ejercicio, alimentación experimental saludable o técnicas de bienestar que la mayoría no conoce pueden ser exactamente lo que necesitas."
+    ],
+    "personal": [
+      "Este mes el universo te invita a conectar tu visión del mundo con tu mundo interior. Eres experto/a en entender sistemas complejos fuera de ti: ahora aplica esa misma inteligencia a comprenderte a ti mismo/a.",
+      "Tu crecimiento personal más profundo viene de aprender que pertenecer no significa conformarse. Puedes ser parte de algo más grande y seguir siendo completamente tú. La autenticidad radical y la conexión profunda no son excluyentes.",
+      "Las estrellas te invitan a cultivar la paciencia con los que no comprenden todavía lo que tú ya ves. Tu perspectiva está adelantada al tiempo presente, pero todos vivimos en el ahora. Encontrar formas de comunicar tu visión de modo accesible es tu desafío y tu misión.",
+      "Hay un propósito más grande que tu ego personal que está esperando ser abrazado. El cosmos te invita este mes a conectar con ese nivel de significado. Lo que haces con tus dones únicos tiene un impacto colectivo que quizás aún no puedes medir."
+    ],
+    "consejo": [
+      "El universo te dice: no todos pueden ver lo que tú ves, y eso está bien. Tu visión sigue siendo válida.",
+      "Conéctate con tu cuerpo este mes. Tu mente vuela alto: necesita un ancla que la traiga de vuelta al presente.",
+      "El cambio que buscas empieza en ti, no en el sistema. Transforma lo interno y lo externo seguirá.",
+      "Date permiso de necesitar a otros. La interdependencia no compromete tu libertad: la enriquece."
+    ],
+    "energia": [
+      "Energía de visionario/a en acción. El futuro que imaginas está más cerca de materializarse de lo que crees.",
+      "Vibración de revolución consciente. Eres agente de cambio y este mes el universo te da las herramientas para serlo.",
+      "Fuerza de colectivo y tribu. Tu mayor poder se multiplica cuando se combina con el de quienes comparten tu visión.",
+      "Energía eléctrica de Urano. Las chispas que saltan de tu mente este mes pueden iniciar incendios transformadores."
+    ]
+  },
+  "piscis": {
+    "general": [
+      "Neptuno, tu planeta regente, sumerge tu vida en una dimensión de sensibilidad, creatividad y conexión espiritual que solo Piscis puede habitar con tanta profundidad. Este mes el velo entre lo visible y lo invisible está especialmente fino para ti.",
+      "Las estrellas revelan un mes de intuición extraordinaria y de conexiones con lo sagrado. Tu sensibilidad es tu radar más preciso. Confía en lo que sientes aunque no puedas verlo ni explicarlo: el universo te habla a través de tus sueños y tus percepciones.",
+      "El cosmos activa tu mundo creativo e imaginativo con una intensidad que puede canalizarse en arte, en proyectos de ayuda o en tu vida espiritual. Lo que creas desde ese lugar profundo tiene el poder de tocar a las personas de formas que la razón no puede alcanzar.",
+      "Este mes el universo te invita a poner límites desde el amor. Tu naturaleza empática puede llevarte a absorber las emociones de todos sin darte cuenta. Cuidarte a ti mismo/a no es egoísmo: es la condición para poder seguir dando."
+    ],
+    "amor": [
+      "Tu capacidad de amar de forma incondicional e intuitiva no tiene igual en el zodíaco. Este mes esa profundidad encuentra reciprocidad en alguien que puede igualarla. El amor que das y el que recibes se equilibran de una forma que hasta ahora quizás no habías experimentado.",
+      "Neptuno activa tu sector romántico con una magia y una ternura que conmueven. Si tienes pareja, un momento de conexión espiritual o de vulnerabilidad compartida llevará el vínculo a un nivel de profundidad nuevo. Si estás soltero/a, una persona llega con una energía que reconoces como familiar.",
+      "Tu intuición amorosa es tu guía más fiable. Cuando algo no se siente bien, no está bien. Cuando algo se siente profundamente correcto, confía en esa percepción aunque la lógica no pueda explicarla todavía. Este mes el amor habla tu idioma.",
+      "Las estrellas te recuerdan que mereces un amor que no requiera que te hagas más pequeño/a para caber. Tu sensibilidad, tu profundidad y tu mundo interior son regalos, no defectos. La persona correcta los verá exactamente así."
+    ],
+    "trabajo": [
+      "Tu creatividad, tu empatía y tu capacidad de conectar con las personas a un nivel profundo son activos laborales únicos. Este mes un proyecto que requiere sensibilidad artística o humana tiene en ti a su mejor ejecutor/a.",
+      "El cosmos favorece todo lo relacionado con el arte, la sanación, la espiritualidad, la psicología o el trabajo social. Si tu profesión toca alguna de estas áreas, este mes podrías tener una inspiración o un resultado que te sorprenda.",
+      "Tu intuición laboral está especialmente afinada. Confía en esa sensación sobre una persona o situación laboral aunque no puedas fundamentarla con datos. Tu percepción ve más allá de lo que muestran las apariencias y raramente se equivoca.",
+      "El universo te recuerda que tus sueños —literales y metafóricos— contienen información valiosa sobre tu dirección profesional. Este mes presta atención a las ideas que llegan en momentos de quietud: pueden ser exactamente la orientación que necesitas."
+    ],
+    "dinero": [
+      "Tu relación con el dinero se clarifica este mes cuando conectas tus finanzas con tu propósito. Cuando lo que haces tiene significado, la abundancia fluye de formas que la lógica no puede predecir. Confía en que el universo sostiene a quienes actúan desde la autenticidad.",
+      "El cosmos te invita a poner más atención a tus finanzas sin perder tu naturaleza soñadora. Un sistema simple de registro económico puede darte la claridad y la paz mental que libera energía para lo que más importa. La estructura financiera puede ser tu aliada.",
+      "Las estrellas favorecen los ingresos vinculados a tu creatividad, tu espiritualidad o tu vocación de servicio. Si hay algo que haces de forma natural y que aporta valor real a los demás, este mes es el momento de monetizarlo con confianza.",
+      "El universo te señala que hay abundancia disponible cuando te permites recibirla sin culpa. Tu signo a veces tiene dificultad para retener lo material por un sentimiento inconsciente de que no lo merece. Este mes trabaja esa creencia: sí lo mereces."
+    ],
+    "salud": [
+      "Tu sistema inmunológico y tus pies son tus zonas a cuidar este mes. Los pies son tu conexión con la tierra —que Piscis a veces necesita recordar—. Caminar descalzo/a sobre hierba o arena puede ser una práctica de salud poderosa y sencilla.",
+      "El cosmos te recuerda que absorbes energías del entorno como una esponja. Tu salud mejora enormemente cuando te rodeas de personas, espacios y situaciones que te nutren en lugar de agotarte. Permítete elegir tu entorno con más conciencia.",
+      "Tu bienestar espiritual y tu salud física están más conectados que en cualquier otro signo. Las prácticas que cuidan ambas dimensiones —meditación, yoga, danza, tiempo en la naturaleza, rituales de autocuidado— son medicinas reales para ti.",
+      "Las estrellas te invitan a prestar atención a tus sueños este mes: pueden contener mensajes sobre tu salud física o emocional. Llevar un diario de sueños podría revelarte patrones que tu mente consciente no está viendo."
+    ],
+    "personal": [
+      "Este mes el universo te invita a confiar en el flujo de tu propia vida. Tu signo conoce el arte de rendirse a lo que es más grande, y esa es precisamente la habilidad que el cosmos está reforzando ahora. Suelta el timón y confía en la corriente.",
+      "Tu crecimiento personal más profundo viene de aprender a distinguir entre tu emoción y la de los demás. Tu empatía es un don, pero también puede confundirte sobre quién eres realmente. Este mes el cosmos te ayuda a encontrar esos límites invisibles pero necesarios.",
+      "Las estrellas te invitan a honrar tu mundo interior con la misma seriedad que le das al mundo exterior. Tus percepciones, tus sueños, tus intuiciones son fuentes de sabiduría real. Dales el espacio y el respeto que merecen.",
+      "Hay una dimensión espiritual en tu vida que está llamando con más fuerza este mes. Puede manifestarse como deseo de silencio, de ritual, de conexión con algo sagrado. Escúchala. En ese espacio sagrado se encuentran las respuestas que buscas."
+    ],
+    "consejo": [
+      "El universo te dice: no todas las corrientes merecen tu energía. Elige conscientemente dónde fluyes.",
+      "Pon un límite hoy. No porque seas egoísta/o, sino porque tu bienestar también importa infinitamente.",
+      "Confía en lo que sientes antes de analizarlo. Tu intuición llega antes que la razón por algo.",
+      "Date permiso de soñar en grande. El universo que imaginas Piscis tiene más posibilidades de hacerse real de lo que crees."
+    ],
+    "energia": [
+      "Energía de océano profundo: tranquilo en superficie, infinito en profundidad. Este mes lo que está debajo es lo que más importa.",
+      "Vibración de compasión universal. Tu capacidad de sentir con otros es un servicio sagrado que el mundo necesita.",
+      "Fuerza de creador/a de mundos. Lo que imaginas con suficiente claridad, el universo lo convierte en realidad.",
+      "Energía de disolución y renacimiento. Algo de lo que ya no eres está siendo disuelto para que lo que sí eres pueda brillar."
+    ]
+  }
+}
