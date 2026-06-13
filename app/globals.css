@@ -9,6 +9,10 @@
   --nebula: #F5F0FF;
 }
 
+html {
+  background-color: var(--midnight);
+}
+
 body {
   background-color: var(--midnight);
   color: var(--nebula);

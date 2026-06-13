@@ -13,7 +13,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="es" className="h-full">
+    <html lang="es" className="h-full" style={{ backgroundColor: "#0D1B2A" }}>
+      <head>
+        <meta name="theme-color" content="#0D1B2A" />
+      </head>
       <body className="min-h-full cosmic-bg">{children}</body>
     </html>
   );

@@ -168,7 +168,7 @@ export default function PreviewPage() {
           {[
             { icon: "🔒", texto: "Pago seguro" },
             { icon: "⚡", texto: "Acceso inmediato" },
-            { icon: "✨", texto: "Solo 1€" },
+            { icon: "✨", texto: "$20 MXN" },
           ].map((g) => (
             <div key={g.texto} className="card-cosmic py-3 px-2">
               <div className="text-xl mb-1">{g.icon}</div>
