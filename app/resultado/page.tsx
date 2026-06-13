@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import { notFound, redirect } from "next/navigation";
 import sql from "@/lib/db";
 import { stripe } from "@/lib/stripe";
