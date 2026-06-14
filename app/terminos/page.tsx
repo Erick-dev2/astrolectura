@@ -196,8 +196,7 @@ export default function TerminosPage() {
               suscripción o solicitud de eliminación de datos:
             </p>
             <p className="mt-2">
-              <strong style={{ color: "#C9A84C" }}>AstroLectura · DigitalEME</strong><br />
-              Correo: <span style={{ color: "rgba(245,240,255,0.6)" }}>llamadaspracticacloser@gmail.com</span>
+              <strong style={{ color: "#C9A84C" }}>AstroLectura · DigitalEME</strong>
             </p>
           </Section>
 
