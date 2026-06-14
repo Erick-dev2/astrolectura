@@ -7,6 +7,7 @@ import { generarHoroscopo, getMesActual, getAnoActual } from "@/lib/selector";
 import { SIGNOS_INFO } from "@/lib/zodiac";
 import type { Signo } from "@/lib/zodiac";
 import Link from "next/link";
+import { PixelPurchase } from "./PixelPurchase";
 
 interface Props {
   searchParams: Promise<{ token?: string }>;
@@ -44,6 +45,7 @@ export default async function ResultadoPage({ searchParams }: Props) {
 
   return (
     <main className="min-h-screen px-4 py-12">
+      <PixelPurchase />
       <div className="max-w-2xl mx-auto">
 
         {/* Cabecera */}

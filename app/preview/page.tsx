@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { getMesActual, getAnoActual } from "@/lib/selector";
+import { fbEvent } from "@/lib/pixel";
 
 interface PreviewData {
   signo: string;
@@ -43,6 +44,7 @@ export default function PreviewPage() {
     const sessionId = sessionStorage.getItem("astro_session");
     if (!sessionId) return;
     setCargando(true);
+    fbEvent("InitiateCheckout", { value: 20, currency: "MXN", num_items: 1 });
     const res = await fetch("/api/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
