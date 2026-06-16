@@ -186,7 +186,7 @@ export default function PreviewPage() {
                 <a href="/terminos" target="_blank" style={{ color: "#C9A84C", textDecoration: "underline" }}>
                   términos y condiciones
                 </a>
-                , incluyendo la suscripción de $200 MXN/mes.
+                .
               </p>
             </div>
           )}
