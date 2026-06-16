@@ -25,10 +25,19 @@ export default async function ResultadoPage({ searchParams }: Props) {
   // Si el webhook aún no llegó, verificamos directamente con Stripe
   if (!sesion.pago_completado && sesion.stripe_session_id) {
     try {
-      const checkoutSession = await stripe.checkout.sessions.retrieve(sesion.stripe_session_id);
-      if (checkoutSession.payment_status === "paid") {
-        await sql`UPDATE sesiones SET pago_completado = TRUE WHERE id = ${token}`;
-        sesion.pago_completado = true;
+      const stripeId = sesion.stripe_session_id as string;
+      if (stripeId.startsWith("pi_")) {
+        const pi = await stripe.paymentIntents.retrieve(stripeId);
+        if (pi.status === "succeeded") {
+          await sql`UPDATE sesiones SET pago_completado = TRUE WHERE id = ${token}`;
+          sesion.pago_completado = true;
+        }
+      } else {
+        const checkoutSession = await stripe.checkout.sessions.retrieve(stripeId);
+        if (checkoutSession.payment_status === "paid") {
+          await sql`UPDATE sesiones SET pago_completado = TRUE WHERE id = ${token}`;
+          sesion.pago_completado = true;
+        }
       }
     } catch {
       // Si falla la consulta a Stripe, seguimos con el estado de la BD

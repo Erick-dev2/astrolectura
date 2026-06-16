@@ -1,43 +1,60 @@
+export const dynamic = "force-dynamic";
+
 import { NextRequest, NextResponse } from "next/server";
+import { stripe } from "@/lib/stripe";
 import sql from "@/lib/db";
+import Stripe from "stripe";
+
+const PRICE_ONE_TIME = "price_1TiE6zIdpOLfyLE9Ql3vvGZG";
+const PRICE_SUBSCRIPTION = "price_1TiE7VIdpOLfyLE96rK9TJor";
 
 export async function POST(req: NextRequest) {
   try {
     const { sessionId } = await req.json();
+    if (!sessionId) return NextResponse.json({ error: "sessionId requerido" }, { status: 400 });
 
-    if (!sessionId) {
-      return NextResponse.json({ error: "sessionId requerido" }, { status: 400 });
-    }
+    const [sesion] = await sql`SELECT id, nombre, pago_completado FROM sesiones WHERE id = ${sessionId}`;
+    if (!sesion) return NextResponse.json({ error: "Sesión no encontrada" }, { status: 404 });
+    if (sesion.pago_completado) return NextResponse.json({ error: "Ya pagado" }, { status: 400 });
 
-    const [sesion] = await sql`
-      SELECT id, nombre, signo, pago_completado
-      FROM sesiones
-      WHERE id = ${sessionId}
-    `;
-
-    if (!sesion) {
-      return NextResponse.json({ error: "Sesión no encontrada" }, { status: 404 });
-    }
-
-    if (sesion.pago_completado) {
-      return NextResponse.json({ error: "Esta sesión ya fue pagada" }, { status: 400 });
-    }
-
-    const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? "http://localhost:3000";
-
-    // Modo test sin Stripe configurado
+    // Modo test
     if (process.env.STRIPE_SECRET_KEY?.includes("placeholder")) {
       await sql`UPDATE sesiones SET pago_completado = TRUE WHERE id = ${sessionId}`;
-      return NextResponse.json({ url: `${appUrl}/resultado?token=${sesion.id}` });
+      return NextResponse.json({ redirect: `/resultado?token=${sessionId}` });
     }
 
-    // Payment Link con ambos productos (lectura + suscripción mensual)
-    const paymentLink = process.env.STRIPE_PAYMENT_LINK!;
-    const paymentUrl = `${paymentLink}?client_reference_id=${sesion.id}`;
+    const customer = await stripe.customers.create({
+      name: sesion.nombre,
+      metadata: { sessionId: sesion.id },
+    });
 
-    return NextResponse.json({ url: paymentUrl });
-  } catch (err) {
-    console.error("Error en /api/checkout:", err);
-    return NextResponse.json({ error: "Error interno" }, { status: 500 });
+    const subscription = await stripe.subscriptions.create({
+      customer: customer.id,
+      items: [{ price: PRICE_SUBSCRIPTION }],
+      trial_period_days: 1,
+      add_invoice_items: [{ price: PRICE_ONE_TIME }],
+      payment_behavior: "default_incomplete",
+      payment_settings: {
+        save_default_payment_method: "on_subscription",
+        payment_method_types: ["card"],
+      },
+      expand: ["latest_invoice.payment_intent"],
+      metadata: { sessionId: sesion.id },
+    });
+
+    const invoice = subscription.latest_invoice as Stripe.Invoice;
+    const paymentIntent = invoice.payment_intent as Stripe.PaymentIntent;
+
+    if (!paymentIntent?.client_secret) {
+      return NextResponse.json({ error: "Error al crear el pago" }, { status: 500 });
+    }
+
+    await sql`UPDATE sesiones SET stripe_session_id = ${paymentIntent.id} WHERE id = ${sessionId}`;
+
+    return NextResponse.json({ clientSecret: paymentIntent.client_secret });
+  } catch (err: unknown) {
+    console.error("Checkout error:", err);
+    const message = err instanceof Error ? err.message : "Error interno";
+    return NextResponse.json({ error: message }, { status: 500 });
   }
 }
