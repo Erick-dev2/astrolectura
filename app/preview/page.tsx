@@ -204,7 +204,7 @@ export default function PreviewPage() {
             </p>
             <Elements
               stripe={stripePromise}
-              options={{ clientSecret, appearance: STRIPE_APPEARANCE, locale: "es-419", paymentMethodOrder: ["card"] }}
+              options={{ clientSecret, appearance: STRIPE_APPEARANCE, locale: "es-419" }}
             >
               <CheckoutForm sessionId={sessionId} />
             </Elements>
