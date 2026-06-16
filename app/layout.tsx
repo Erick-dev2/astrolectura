@@ -19,6 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="es" className="h-full" style={{ backgroundColor: "#0D1B2A" }}>
       <head>
         <meta name="theme-color" content="#0D1B2A" />
+        <meta name="facebook-domain-verification" content="m2iv2292zon4kquahy5me2k7c7g8uj" />
       </head>
       <body className="min-h-full cosmic-bg">
         {children}
