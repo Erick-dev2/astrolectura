@@ -33,10 +33,18 @@ export async function POST(req: NextRequest) {
 
       // Adjuntar tarjeta al cliente y crear suscripción mensual
       if (customerId && pi.payment_method) {
-        try {
-          const paymentMethodId = pi.payment_method as string;
+        const paymentMethodId = pi.payment_method as string;
 
+        try {
           await stripe.paymentMethods.attach(paymentMethodId, { customer: customerId });
+        } catch (attachErr: unknown) {
+          const code = (attachErr as { code?: string })?.code;
+          if (code !== "resource_already_exists") {
+            console.error("Error adjuntando tarjeta:", attachErr);
+          }
+        }
+
+        try {
           await stripe.customers.update(customerId, {
             invoice_settings: { default_payment_method: paymentMethodId },
           });
@@ -47,6 +55,7 @@ export async function POST(req: NextRequest) {
             default_payment_method: paymentMethodId,
             metadata: { sessionId: sessionId ?? "" },
           });
+          console.log("Suscripción creada para customer:", customerId);
         } catch (subErr) {
           console.error("Error creando suscripción:", subErr);
         }
