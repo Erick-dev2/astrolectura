@@ -28,7 +28,7 @@ export async function POST(req: NextRequest) {
       currency: "mxn",
       customer: customer.id,
       setup_future_usage: "off_session",
-      statement_descriptor_suffix: "ASTROLECTURA",
+      statement_descriptor: "ASTROLECTURA",
       metadata: { sessionId: sesion.id, customerId: customer.id },
     });
 
