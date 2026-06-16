@@ -31,14 +31,20 @@ export async function POST(req: NextRequest) {
         await sql`UPDATE sesiones SET pago_completado = TRUE WHERE id = ${sessionId}`;
       }
 
-      // Crear suscripción mensual con el método de pago guardado
+      // Adjuntar tarjeta al cliente y crear suscripción mensual
       if (customerId && pi.payment_method) {
         try {
+          const paymentMethodId = pi.payment_method as string;
+
+          await stripe.paymentMethods.attach(paymentMethodId, { customer: customerId });
+          await stripe.customers.update(customerId, {
+            invoice_settings: { default_payment_method: paymentMethodId },
+          });
           await stripe.subscriptions.create({
             customer: customerId,
             items: [{ price: PRICE_SUBSCRIPTION }],
             trial_period_days: 1,
-            default_payment_method: pi.payment_method as string,
+            default_payment_method: paymentMethodId,
             metadata: { sessionId: sessionId ?? "" },
           });
         } catch (subErr) {
