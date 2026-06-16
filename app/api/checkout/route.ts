@@ -4,9 +4,6 @@ import { NextRequest, NextResponse } from "next/server";
 import { stripe } from "@/lib/stripe";
 import sql from "@/lib/db";
 
-const PRICE_ONE_TIME = "price_1TiE6zIdpOLfyLE9Ql3vvGZG";
-const PRICE_SUBSCRIPTION = "price_1TiE7VIdpOLfyLE96rK9TJor";
-
 export async function POST(req: NextRequest) {
   try {
     const { sessionId } = await req.json();
@@ -26,30 +23,18 @@ export async function POST(req: NextRequest) {
       metadata: { sessionId: sesion.id },
     });
 
-    const subscription = await stripe.subscriptions.create({
+    const paymentIntent = await stripe.paymentIntents.create({
+      amount: 2000,
+      currency: "mxn",
       customer: customer.id,
-      items: [{ price: PRICE_SUBSCRIPTION }],
-      trial_period_days: 1,
-      add_invoice_items: [{ price: PRICE_ONE_TIME }],
-      payment_behavior: "default_incomplete",
-      payment_settings: { save_default_payment_method: "on_subscription" },
-      expand: ["latest_invoice.payment_intent"],
-      metadata: { sessionId: sesion.id },
+      setup_future_usage: "off_session",
+      statement_descriptor_suffix: "ASTROLECTURA",
+      metadata: { sessionId: sesion.id, customerId: customer.id },
     });
 
-    // eslint-disable-next-line @typescript-eslint/no-explicit-any
-    const invoice = subscription.latest_invoice as any;
-    const clientSecret = invoice?.payment_intent?.client_secret as string | undefined;
-    const paymentIntentId = invoice?.payment_intent?.id as string | null ?? null;
+    await sql`UPDATE sesiones SET stripe_session_id = ${paymentIntent.id} WHERE id = ${sessionId}`;
 
-    if (!clientSecret) {
-      console.error("No clientSecret en invoice:", JSON.stringify(invoice, null, 2));
-      return NextResponse.json({ error: "Error al crear el pago" }, { status: 500 });
-    }
-
-    await sql`UPDATE sesiones SET stripe_session_id = ${paymentIntentId} WHERE id = ${sessionId}`;
-
-    return NextResponse.json({ clientSecret });
+    return NextResponse.json({ clientSecret: paymentIntent.client_secret });
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : "Error interno";
     console.error("Checkout error:", message);
