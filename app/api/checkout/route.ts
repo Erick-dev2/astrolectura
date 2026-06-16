@@ -3,8 +3,6 @@ export const dynamic = "force-dynamic";
 import { NextRequest, NextResponse } from "next/server";
 import { stripe } from "@/lib/stripe";
 import sql from "@/lib/db";
-import Stripe from "stripe";
-
 const PRICE_ONE_TIME = "price_1TiE6zIdpOLfyLE9Ql3vvGZG";
 const PRICE_SUBSCRIPTION = "price_1TiE7VIdpOLfyLE96rK9TJor";
 
@@ -42,16 +40,18 @@ export async function POST(req: NextRequest) {
       metadata: { sessionId: sesion.id },
     });
 
-    const invoice = subscription.latest_invoice as Stripe.Invoice;
-    const paymentIntent = invoice.payment_intent as Stripe.PaymentIntent;
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const invoice = subscription.latest_invoice as any;
+    const clientSecret = invoice?.payment_intent?.client_secret as string | undefined;
+    const paymentIntentId = invoice?.payment_intent?.id as string | undefined;
 
-    if (!paymentIntent?.client_secret) {
+    if (!clientSecret) {
       return NextResponse.json({ error: "Error al crear el pago" }, { status: 500 });
     }
 
-    await sql`UPDATE sesiones SET stripe_session_id = ${paymentIntent.id} WHERE id = ${sessionId}`;
+    await sql`UPDATE sesiones SET stripe_session_id = ${paymentIntentId} WHERE id = ${sessionId}`;
 
-    return NextResponse.json({ clientSecret: paymentIntent.client_secret });
+    return NextResponse.json({ clientSecret });
   } catch (err: unknown) {
     console.error("Checkout error:", err);
     const message = err instanceof Error ? err.message : "Error interno";
