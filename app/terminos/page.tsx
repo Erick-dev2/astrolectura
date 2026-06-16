@@ -104,7 +104,7 @@ export default function TerminosPage() {
             <p className="mt-4">
               La suscripción comienza con un{" "}
               <strong style={{ color: "#F5F0FF" }}>período de prueba gratuito de 1 día</strong>.
-              Transcurrido ese período, se realizará el primer cobro de $199 MXN y la
+              Transcurrido ese período, se realizará el primer cobro de $200 MXN y la
               suscripción se renovará automáticamente cada mes hasta que el usuario la cancele.
             </p>
             <p>
