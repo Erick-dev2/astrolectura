@@ -49,7 +49,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Error al crear el pago" }, { status: 500 });
     }
 
-    await sql`UPDATE sesiones SET stripe_session_id = ${paymentIntentId} WHERE id = ${sessionId}`;
+    await sql`UPDATE sesiones SET stripe_session_id = ${paymentIntentId ?? null} WHERE id = ${sessionId}`;
 
     return NextResponse.json({ clientSecret });
   } catch (err: unknown) {
