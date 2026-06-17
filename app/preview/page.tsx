@@ -165,23 +165,34 @@ export default function PreviewPage() {
 
           {/* CTA encima del fade */}
           {!clientSecret && (
-            <div className="relative px-6 pb-6 pt-2 text-center" style={{ zIndex: 10 }}>
-              <div className="text-3xl mb-2">🔮</div>
-              <p className="font-semibold text-base mb-1" style={{ color: "#F5F0FF" }}>
-                Desbloquea tu lectura completa
-              </p>
-              <p className="text-xs mb-4" style={{ color: "rgba(245,240,255,0.5)" }}>
-                Amor · Trabajo · Dinero · Salud · Consejo del universo
-              </p>
+            <div className="relative px-5 pb-7 pt-0 text-center" style={{ zIndex: 10 }}>
               <button
                 onClick={handleIniciarPago}
                 disabled={cargandoPago}
-                className="btn-gold w-full py-3 text-base disabled:opacity-50"
+                style={{
+                  width: "100%",
+                  padding: "16px 20px",
+                  borderRadius: "16px",
+                  border: "1px solid rgba(201,168,76,0.6)",
+                  background: "linear-gradient(135deg, rgba(201,168,76,0.15) 0%, rgba(201,168,76,0.08) 100%)",
+                  backdropFilter: "blur(8px)",
+                  cursor: cargandoPago ? "not-allowed" : "pointer",
+                  opacity: cargandoPago ? 0.6 : 1,
+                  transition: "all 0.2s",
+                }}
               >
-                {cargandoPago ? "Preparando pago..." : "Revelar mi lectura completa — $20 MXN"}
+                <p style={{ color: "#C9A84C", fontSize: "11px", fontWeight: 600, letterSpacing: "3px", marginBottom: "6px" }}>
+                  🔮 LECTURA COMPLETA
+                </p>
+                <p style={{ color: "#F5F0FF", fontSize: "17px", fontWeight: 700, marginBottom: "4px" }}>
+                  {cargandoPago ? "Preparando pago..." : "Quiero saber mi lectura completa"}
+                </p>
+                <p style={{ color: "#C9A84C", fontSize: "15px", fontWeight: 600 }}>
+                  por solo $20 pesos mexicanos
+                </p>
               </button>
               {errorPago && <p className="mt-2 text-xs" style={{ color: "#f87171" }}>{errorPago}</p>}
-              <p className="mt-2 text-xs" style={{ color: "rgba(245,240,255,0.3)" }}>
+              <p className="mt-3 text-xs" style={{ color: "rgba(245,240,255,0.3)" }}>
                 Al continuar aceptas los{" "}
                 <a href="/terminos" target="_blank" style={{ color: "#C9A84C", textDecoration: "underline" }}>
                   términos y condiciones

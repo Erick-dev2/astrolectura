@@ -2,6 +2,7 @@
 
 import { useState, useMemo } from "react";
 import { useRouter } from "next/navigation";
+import { calcularSigno, SIGNOS_INFO } from "@/lib/zodiac";
 
 const MESES = [
   "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio",
@@ -18,7 +19,7 @@ const inputBase: React.CSSProperties = {
   borderRadius: "14px",
   outline: "none",
   width: "100%",
-  fontSize: "16px", // 16px evita el zoom automático en iOS
+  fontSize: "16px",
 };
 
 const selectStyle: React.CSSProperties = {
@@ -29,6 +30,24 @@ const selectStyle: React.CSSProperties = {
   cursor: "pointer",
 };
 
+const STARS = [
+  { x: "8%",  y: "12%", size: "1px",   op: 0.6 },
+  { x: "20%", y: "28%", size: "1.5px", op: 0.4 },
+  { x: "35%", y: "8%",  size: "1px",   op: 0.7 },
+  { x: "55%", y: "18%", size: "2px",   op: 0.5 },
+  { x: "70%", y: "35%", size: "1px",   op: 0.6 },
+  { x: "82%", y: "10%", size: "1.5px", op: 0.4 },
+  { x: "90%", y: "55%", size: "1px",   op: 0.5 },
+  { x: "15%", y: "65%", size: "1.5px", op: 0.3 },
+  { x: "45%", y: "75%", size: "1px",   op: 0.6 },
+  { x: "65%", y: "80%", size: "2px",   op: 0.4 },
+  { x: "78%", y: "70%", size: "1px",   op: 0.5 },
+  { x: "30%", y: "90%", size: "1.5px", op: 0.3 },
+  { x: "5%",  y: "45%", size: "1px",   op: 0.4 },
+  { x: "95%", y: "30%", size: "1.5px", op: 0.5 },
+  { x: "50%", y: "50%", size: "1px",   op: 0.3 },
+];
+
 export default function InicioPage() {
   const router = useRouter();
   const [nombre, setNombre] = useState("");
@@ -37,6 +56,7 @@ export default function InicioPage() {
   const [ano, setAno] = useState("");
   const [cargando, setCargando] = useState(false);
   const [error, setError] = useState("");
+  const [signoTransicion, setSignoTransicion] = useState<string | null>(null);
 
   const diasEnMes = useMemo(() => {
     if (!mes || !ano) return 31;
@@ -58,13 +78,19 @@ export default function InicioPage() {
       return;
     }
 
+    const signo = calcularSigno(fechaNacimiento);
+    setSignoTransicion(SIGNOS_INFO[signo].emoji);
     setCargando(true);
 
-    const res = await fetch("/api/sesion", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ nombre: nombre.trim(), fechaNacimiento }),
-    });
+    const [res] = await Promise.all([
+      fetch("/api/sesion", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ nombre: nombre.trim(), fechaNacimiento }),
+      }),
+      new Promise<void>((resolve) => setTimeout(resolve, 3200)),
+    ]);
+
     const data = await res.json();
 
     if (data.sessionId) {
@@ -76,10 +102,81 @@ export default function InicioPage() {
     } else {
       setError("Error al preparar tu lectura. Inténtalo de nuevo.");
       setCargando(false);
+      setSignoTransicion(null);
     }
   }
 
   const listo = nombre.trim() && dia && mes && ano;
+
+  // Pantalla de transición
+  if (cargando) {
+    return (
+      <main style={{
+        position: "fixed", inset: 0, zIndex: 50,
+        background: "radial-gradient(ellipse at 50% 30%, #2a1060 0%, #0D1B2A 65%, #060e18 100%)",
+        display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
+        textAlign: "center", padding: "0 24px",
+      }}>
+        {/* Estrellas de fondo */}
+        {STARS.map((s, i) => (
+          <div key={i} aria-hidden style={{
+            position: "fixed",
+            left: s.x, top: s.y,
+            width: s.size, height: s.size,
+            borderRadius: "50%",
+            background: "#fff",
+            opacity: s.op,
+            animation: `twinkle ${2 + (i % 3)}s ease-in-out infinite`,
+            animationDelay: `${i * 0.3}s`,
+          }} />
+        ))}
+
+        {/* Símbolo zodiacal */}
+        <div className="anim-fade">
+          <div className="float-anim" style={{ fontSize: "90px", lineHeight: 1, marginBottom: "28px" }}>
+            {signoTransicion ?? "✨"}
+          </div>
+        </div>
+
+        {/* Marca */}
+        <p className="anim-1" style={{
+          color: "#C9A84C", letterSpacing: "6px", fontSize: "11px",
+          fontWeight: 600, marginBottom: "36px",
+        }}>
+          ✦ ASTROLECTURA ✦
+        </p>
+
+        {/* Mensaje */}
+        <p className="anim-2" style={{
+          color: "rgba(245,240,255,0.55)", fontSize: "17px",
+          fontWeight: 400, marginBottom: "10px", lineHeight: 1.4,
+        }}>
+          Según el día de hoy,
+        </p>
+        <p className="anim-3" style={{
+          color: "#F5F0FF", fontSize: "26px",
+          fontWeight: 700, lineHeight: 1.3, marginBottom: "32px",
+        }}>
+          los astros te dicen<br />lo siguiente
+        </p>
+
+        {/* Línea dorada */}
+        <div className="anim-line" style={{
+          height: "2px",
+          background: "linear-gradient(90deg, transparent, #C9A84C, transparent)",
+          borderRadius: "1px",
+        }} />
+
+        {/* Puntos animados */}
+        <p className="anim-4" style={{
+          color: "rgba(201,168,76,0.5)", fontSize: "13px",
+          letterSpacing: "3px", marginTop: "32px",
+        }}>
+          Preparando tu lectura...
+        </p>
+      </main>
+    );
+  }
 
   return (
     <main
@@ -88,7 +185,6 @@ export default function InicioPage() {
         background: "radial-gradient(ellipse at 50% 0%, #2a1060 0%, #0D1B2A 55%, #060e18 100%)",
       }}
     >
-      {/* Estrellitas decorativas */}
       <div aria-hidden style={{ position: "fixed", inset: 0, pointerEvents: "none", zIndex: 0,
         backgroundImage: `
           radial-gradient(1px 1px at 15% 20%, rgba(255,255,255,0.5) 0%, transparent 100%),
@@ -102,7 +198,6 @@ export default function InicioPage() {
 
       <div className="relative z-10 flex flex-col flex-1 items-center justify-center px-5 py-10">
 
-        {/* Cabecera */}
         <div className="text-center mb-7">
           <span className="text-base tracking-widest" style={{ color: "#C9A84C", letterSpacing: "6px" }}>
             ✦ ASTROLECTURA ✦
@@ -115,21 +210,16 @@ export default function InicioPage() {
           </p>
         </div>
 
-        {/* Card */}
-        <div
-          className="w-full"
-          style={{
-            maxWidth: "420px",
-            background: "rgba(255,255,255,0.05)",
-            border: "1px solid rgba(201,168,76,0.25)",
-            borderRadius: "20px",
-            padding: "24px 20px",
-            backdropFilter: "blur(12px)",
-          }}
-        >
+        <div className="w-full" style={{
+          maxWidth: "420px",
+          background: "rgba(255,255,255,0.05)",
+          border: "1px solid rgba(201,168,76,0.25)",
+          borderRadius: "20px",
+          padding: "24px 20px",
+          backdropFilter: "blur(12px)",
+        }}>
           <form onSubmit={handleSubmit} style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
 
-            {/* Nombre */}
             <div>
               <label style={{ display: "block", fontSize: "13px", fontWeight: 600, color: "#C9A84C", marginBottom: "8px", letterSpacing: "0.5px" }}>
                 ¿Cómo te llamas?
@@ -145,14 +235,12 @@ export default function InicioPage() {
               />
             </div>
 
-            {/* Fecha */}
             <div>
               <label style={{ display: "block", fontSize: "13px", fontWeight: 600, color: "#C9A84C", marginBottom: "8px", letterSpacing: "0.5px" }}>
                 Fecha de nacimiento
               </label>
               <div style={{ display: "grid", gridTemplateColumns: "1fr 1.4fr 1.1fr", gap: "8px" }}>
 
-                {/* Día */}
                 <div style={{ position: "relative" }}>
                   <select value={dia} onChange={(e) => { setDia(e.target.value); setError(""); }} required style={selectStyle}>
                     <option value="" style={{ background: "#1a0a2e" }}>Día</option>
@@ -163,7 +251,6 @@ export default function InicioPage() {
                   <span style={{ position: "absolute", right: "10px", top: "50%", transform: "translateY(-50%)", color: "#C9A84C", fontSize: "10px", pointerEvents: "none" }}>▾</span>
                 </div>
 
-                {/* Mes */}
                 <div style={{ position: "relative" }}>
                   <select
                     value={mes}
@@ -176,8 +263,7 @@ export default function InicioPage() {
                       }
                       setError("");
                     }}
-                    required
-                    style={selectStyle}
+                    required style={selectStyle}
                   >
                     <option value="" style={{ background: "#1a0a2e" }}>Mes</option>
                     {MESES.map((m, i) => (
@@ -187,7 +273,6 @@ export default function InicioPage() {
                   <span style={{ position: "absolute", right: "10px", top: "50%", transform: "translateY(-50%)", color: "#C9A84C", fontSize: "10px", pointerEvents: "none" }}>▾</span>
                 </div>
 
-                {/* Año */}
                 <div style={{ position: "relative" }}>
                   <select
                     value={ano}
@@ -200,8 +285,7 @@ export default function InicioPage() {
                       }
                       setError("");
                     }}
-                    required
-                    style={selectStyle}
+                    required style={selectStyle}
                   >
                     <option value="" style={{ background: "#1a0a2e" }}>Año</option>
                     {ANOS.map((a) => (
@@ -220,28 +304,21 @@ export default function InicioPage() {
 
             <button
               type="submit"
-              disabled={cargando || !listo}
+              disabled={!listo}
               style={{
                 background: listo ? "linear-gradient(135deg, #C9A84C 0%, #e8c96a 100%)" : "rgba(201,168,76,0.3)",
                 color: listo ? "#0D1B2A" : "rgba(245,240,255,0.4)",
-                fontWeight: 700,
-                fontSize: "16px",
-                padding: "14px",
-                borderRadius: "9999px",
-                border: "none",
-                width: "100%",
-                cursor: listo ? "pointer" : "not-allowed",
-                transition: "all 0.2s",
-                letterSpacing: "0.3px",
+                fontWeight: 700, fontSize: "16px", padding: "14px",
+                borderRadius: "9999px", border: "none", width: "100%",
+                cursor: listo ? "pointer" : "not-allowed", transition: "all 0.2s",
               }}
             >
-              {cargando ? "Preparando tu lectura..." : "Ver mi horóscopo →"}
+              Ver mi horóscopo →
             </button>
 
           </form>
         </div>
 
-        {/* Garantías */}
         <div style={{ display: "flex", gap: "20px", marginTop: "20px", flexWrap: "wrap", justifyContent: "center" }}>
           {["🔒 Datos privados", "⚡ Acceso inmediato", "✨ $20 MXN"].map((item) => (
             <span key={item} style={{ fontSize: "12px", color: "rgba(245,240,255,0.35)" }}>{item}</span>
