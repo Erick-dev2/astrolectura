@@ -6,15 +6,24 @@ export async function POST(req: NextRequest) {
   try {
     const { nombre, fechaNacimiento, respuestas } = await req.json();
 
-    if (!nombre || !fechaNacimiento || !respuestas) {
+    if (!nombre || !fechaNacimiento) {
       return NextResponse.json({ error: "Datos incompletos" }, { status: 400 });
     }
+
+    const respuestasFinal = respuestas ?? {
+      area: "personal",
+      estado: "esperanza",
+      reto: "ninguno",
+      amor: "privado",
+      economia: "estable",
+      energia: "claridad",
+    };
 
     const signo = calcularSigno(fechaNacimiento);
 
     const [sesion] = await sql`
       INSERT INTO sesiones (nombre, fecha_nacimiento, signo, respuestas)
-      VALUES (${nombre}, ${fechaNacimiento}, ${signo}, ${JSON.stringify(respuestas)})
+      VALUES (${nombre}, ${fechaNacimiento}, ${signo}, ${JSON.stringify(respuestasFinal)})
       RETURNING id, signo
     `;
 

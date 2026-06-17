@@ -59,9 +59,24 @@ export default function InicioPage() {
     }
 
     setCargando(true);
-    sessionStorage.setItem("astro_nombre", nombre.trim());
-    sessionStorage.setItem("astro_fecha", fechaNacimiento);
-    router.push("/cuestionario");
+
+    const res = await fetch("/api/sesion", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ nombre: nombre.trim(), fechaNacimiento }),
+    });
+    const data = await res.json();
+
+    if (data.sessionId) {
+      sessionStorage.setItem("astro_nombre", nombre.trim());
+      sessionStorage.setItem("astro_fecha", fechaNacimiento);
+      sessionStorage.setItem("astro_session", data.sessionId);
+      sessionStorage.setItem("astro_signo", data.signo ?? "");
+      router.push("/preview");
+    } else {
+      setError("Error al preparar tu lectura. Inténtalo de nuevo.");
+      setCargando(false);
+    }
   }
 
   const listo = nombre.trim() && dia && mes && ano;
@@ -220,7 +235,7 @@ export default function InicioPage() {
                 letterSpacing: "0.3px",
               }}
             >
-              {cargando ? "Calculando tu signo..." : "Continuar →"}
+              {cargando ? "Preparando tu lectura..." : "Ver mi horóscopo →"}
             </button>
 
           </form>
@@ -228,7 +243,7 @@ export default function InicioPage() {
 
         {/* Garantías */}
         <div style={{ display: "flex", gap: "20px", marginTop: "20px", flexWrap: "wrap", justifyContent: "center" }}>
-          {["🔒 Datos privados", "⚡ Solo 2 minutos", "✨ $20 MXN"].map((item) => (
+          {["🔒 Datos privados", "⚡ Acceso inmediato", "✨ $20 MXN"].map((item) => (
             <span key={item} style={{ fontSize: "12px", color: "rgba(245,240,255,0.35)" }}>{item}</span>
           ))}
         </div>
