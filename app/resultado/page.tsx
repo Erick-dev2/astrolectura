@@ -54,7 +54,7 @@ export default async function ResultadoPage({ searchParams }: Props) {
 
   return (
     <main className="min-h-screen px-4 py-12">
-      <PixelPurchase />
+      <PixelPurchase eventId={sesion.stripe_session_id ?? sesion.id} />
       <div className="max-w-2xl mx-auto">
 
         {/* Cabecera */}

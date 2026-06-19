@@ -6,8 +6,11 @@ import sql from "@/lib/db";
 
 export async function POST(req: NextRequest) {
   try {
-    const { sessionId } = await req.json();
+    const { sessionId, fbp, fbc } = await req.json();
     if (!sessionId) return NextResponse.json({ error: "sessionId requerido" }, { status: 400 });
+
+    const clientIp = req.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ?? "";
+    const userAgent = (req.headers.get("user-agent") ?? "").slice(0, 200);
 
     const [sesion] = await sql`SELECT id, nombre, pago_completado FROM sesiones WHERE id = ${sessionId}`;
     if (!sesion) return NextResponse.json({ error: "Sesión no encontrada" }, { status: 404 });
@@ -29,7 +32,14 @@ export async function POST(req: NextRequest) {
       customer: customer.id,
       setup_future_usage: "off_session",
       statement_descriptor_suffix: "ASTROLECTURA",
-      metadata: { sessionId: sesion.id, customerId: customer.id },
+      metadata: {
+        sessionId: sesion.id,
+        customerId: customer.id,
+        fbp: fbp ?? "",
+        fbc: fbc ?? "",
+        clientIp,
+        userAgent,
+      },
     });
 
     await sql`UPDATE sesiones SET stripe_session_id = ${paymentIntent.id} WHERE id = ${sessionId}`;

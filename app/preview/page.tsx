@@ -10,6 +10,11 @@ import { CheckoutForm } from "./CheckoutForm";
 
 const stripePromise = loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!);
 
+function getCookie(name: string): string | undefined {
+  const match = document.cookie.match(new RegExp(`(?:^|; )${name}=([^;]*)`));
+  return match ? decodeURIComponent(match[1]) : undefined;
+}
+
 const STRIPE_APPEARANCE = {
   theme: "night" as const,
   variables: {
@@ -75,10 +80,13 @@ export default function PreviewPage() {
     setErrorPago("");
     fbEvent("InitiateCheckout", { value: 20, currency: "MXN", num_items: 1 });
 
+    const fbp = getCookie("_fbp");
+    const fbc = getCookie("_fbc");
+
     const res = await fetch("/api/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ sessionId }),
+      body: JSON.stringify({ sessionId, fbp, fbc }),
     });
     const d = await res.json();
 

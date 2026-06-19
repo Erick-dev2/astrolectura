@@ -4,6 +4,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { stripe } from "@/lib/stripe";
 import sql from "@/lib/db";
 import Stripe from "stripe";
+import { sendPurchaseEvent } from "@/lib/metaConversions";
 
 const PRICE_SUBSCRIPTION = "price_1TiE7VIdpOLfyLE96rK9TJor";
 
@@ -30,6 +31,16 @@ export async function POST(req: NextRequest) {
       if (sessionId) {
         await sql`UPDATE sesiones SET pago_completado = TRUE WHERE id = ${sessionId}`;
       }
+
+      await sendPurchaseEvent({
+        eventId: pi.id,
+        value: pi.amount / 100,
+        currency: pi.currency.toUpperCase(),
+        clientIp: pi.metadata?.clientIp,
+        userAgent: pi.metadata?.userAgent,
+        fbp: pi.metadata?.fbp,
+        fbc: pi.metadata?.fbc,
+      });
 
       // Adjuntar tarjeta al cliente y crear suscripción mensual
       if (customerId && pi.payment_method) {
