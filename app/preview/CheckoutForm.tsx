@@ -60,9 +60,9 @@ export function CheckoutForm({ sessionId }: Props) {
       </button>
 
       <p style={{ fontSize: "11px", color: "rgba(245,240,255,0.35)", textAlign: "center", margin: 0 }}>
-        🔒 Pago seguro · Al continuar aceptas la{" "}
+        🔒 Pago seguro · Al continuar aceptas los{" "}
         <a href="/terminos" target="_blank" style={{ color: "#C9A84C" }}>
-          suscripción de $200 MXN/mes
+          términos y condiciones
         </a>
       </p>
     </form>
