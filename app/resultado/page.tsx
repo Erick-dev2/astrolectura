@@ -46,6 +46,16 @@ export default async function ResultadoPage({ searchParams }: Props) {
 
   if (!sesion.pago_completado) redirect("/preview");
 
+  let montoPagadoMXN = 20;
+  if (sesion.stripe_session_id?.startsWith("pi_")) {
+    try {
+      const pi = await stripe.paymentIntents.retrieve(sesion.stripe_session_id);
+      montoPagadoMXN = pi.amount / 100;
+    } catch {
+      // Si falla, nos quedamos con el valor por defecto
+    }
+  }
+
   const h = generarHoroscopo(sesion.id, sesion.signo as Signo, sesion.respuestas as Record<string, string>);
   const info = SIGNOS_INFO[sesion.signo as Signo];
   const mes = getMesActual();
@@ -54,7 +64,7 @@ export default async function ResultadoPage({ searchParams }: Props) {
 
   return (
     <main className="min-h-screen px-4 py-12">
-      <PixelPurchase eventId={sesion.stripe_session_id ?? sesion.id} />
+      <PixelPurchase eventId={sesion.stripe_session_id ?? sesion.id} value={montoPagadoMXN} />
       <div className="max-w-2xl mx-auto">
 
         {/* Cabecera */}

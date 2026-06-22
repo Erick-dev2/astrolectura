@@ -3,6 +3,7 @@
 import { useState, useMemo } from "react";
 import { useRouter } from "next/navigation";
 import { calcularSigno, SIGNOS_INFO } from "@/lib/zodiac";
+import { getPrecioActualMXN } from "@/lib/pricing";
 
 const MESES = [
   "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio",
@@ -320,7 +321,7 @@ export default function InicioPage() {
         </div>
 
         <div style={{ display: "flex", gap: "20px", marginTop: "20px", flexWrap: "wrap", justifyContent: "center" }}>
-          {["🔒 Datos privados", "⚡ Acceso inmediato", "✨ $20 MXN"].map((item) => (
+          {["🔒 Datos privados", "⚡ Acceso inmediato", `✨ $${getPrecioActualMXN()} MXN`].map((item) => (
             <span key={item} style={{ fontSize: "12px", color: "rgba(245,240,255,0.35)" }}>{item}</span>
           ))}
         </div>

@@ -70,7 +70,10 @@ export default function TerminosPage() {
           <Section titulo="4. Pago único — Lectura del mes en curso">
             <p>
               Para acceder a la lectura astrológica personalizada del mes en curso, el usuario
-              realiza un <strong style={{ color: "#F5F0FF" }}>pago único de $20 MXN</strong> (impuestos incluidos). Este pago
+              realiza un <strong style={{ color: "#F5F0FF" }}>pago único</strong> (impuestos incluidos), cuyo importe
+              corresponde al precio vigente mostrado en el momento de la compra. Durante el periodo de
+              lanzamiento, este precio es de <strong style={{ color: "#F5F0FF" }}>$20 MXN</strong>, y pasará a ser de{" "}
+              <strong style={{ color: "#F5F0FF" }}>$100 MXN</strong> una vez finalice dicha promoción. Este pago
               da acceso inmediato al contenido digital generado, incluyendo la opción de
               descarga en PDF.
             </p>

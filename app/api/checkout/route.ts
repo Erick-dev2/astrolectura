@@ -3,6 +3,7 @@ export const dynamic = "force-dynamic";
 import { NextRequest, NextResponse } from "next/server";
 import { stripe } from "@/lib/stripe";
 import sql from "@/lib/db";
+import { getPrecioActualMXN } from "@/lib/pricing";
 
 export async function POST(req: NextRequest) {
   try {
@@ -26,8 +27,10 @@ export async function POST(req: NextRequest) {
       metadata: { sessionId: sesion.id },
     });
 
+    const precioMXN = getPrecioActualMXN();
+
     const paymentIntent = await stripe.paymentIntents.create({
-      amount: 2000,
+      amount: precioMXN * 100,
       currency: "mxn",
       customer: customer.id,
       setup_future_usage: "off_session",
@@ -44,7 +47,7 @@ export async function POST(req: NextRequest) {
 
     await sql`UPDATE sesiones SET stripe_session_id = ${paymentIntent.id} WHERE id = ${sessionId}`;
 
-    return NextResponse.json({ clientSecret: paymentIntent.client_secret });
+    return NextResponse.json({ clientSecret: paymentIntent.client_secret, precioMXN });
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : "Error interno";
     console.error("Checkout error:", message);

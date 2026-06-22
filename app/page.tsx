@@ -1,5 +1,8 @@
+export const dynamic = "force-dynamic";
+
 import Link from "next/link";
 import { getMesActual, getAnoActual } from "@/lib/selector";
+import { getPrecioActualMXN } from "@/lib/pricing";
 
 const SIGNOS = [
   { emoji: "♈", nombre: "Aries" },
@@ -20,6 +23,7 @@ export default function LandingPage() {
   const mes = getMesActual();
   const ano = getAnoActual();
   const mesCapital = mes.charAt(0).toUpperCase() + mes.slice(1);
+  const precioMXN = getPrecioActualMXN();
 
   return (
     <main className="relative min-h-screen flex flex-col">
@@ -51,7 +55,7 @@ export default function LandingPage() {
         </p>
 
         <p className="text-4xl font-bold mb-2" style={{ color: "#C9A84C" }}>
-          $20 MXN
+          ${precioMXN} MXN
         </p>
         <p className="text-sm mb-10" style={{ color: "rgba(245,240,255,0.4)" }}>
           Pago único · Resultado inmediato · Descarga en PDF incluida
@@ -114,7 +118,7 @@ export default function LandingPage() {
             {[
               { paso: "1", titulo: "Tus datos", desc: "Tu nombre y fecha de nacimiento exacta" },
               { paso: "2", titulo: "El cuestionario", desc: "6 preguntas sobre tu vida ahorita" },
-              { paso: "3", titulo: "Pago seguro", desc: "Desbloquea tu lectura completa por $20 MXN" },
+              { paso: "3", titulo: "Pago seguro", desc: `Desbloquea tu lectura completa por $${precioMXN} MXN` },
               { paso: "4", titulo: "Tu horóscopo", desc: "Lectura personalizada al instante + PDF" },
             ].map((item) => (
               <div key={item.paso} className="card-cosmic flex items-center gap-4 p-4">

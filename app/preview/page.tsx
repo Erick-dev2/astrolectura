@@ -6,6 +6,8 @@ import { loadStripe } from "@stripe/stripe-js";
 import { Elements } from "@stripe/react-stripe-js";
 import { getMesActual, getAnoActual } from "@/lib/selector";
 import { fbEvent } from "@/lib/pixel";
+import { getPrecioActualMXN, PRECIO_REGULAR_MXN } from "@/lib/pricing";
+import { Countdown } from "./Countdown";
 import { CheckoutForm } from "./CheckoutForm";
 
 const stripePromise = loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!);
@@ -57,6 +59,7 @@ export default function PreviewPage() {
   const [clientSecret, setClientSecret] = useState<string | null>(null);
   const [cargandoPago, setCargandoPago] = useState(false);
   const [errorPago, setErrorPago] = useState("");
+  const [precioMXN, setPrecioMXN] = useState(getPrecioActualMXN());
 
   const mes = getMesActual();
   const ano = getAnoActual();
@@ -78,7 +81,7 @@ export default function PreviewPage() {
     if (!sessionId) return;
     setCargandoPago(true);
     setErrorPago("");
-    fbEvent("InitiateCheckout", { value: 20, currency: "MXN", num_items: 1 });
+    fbEvent("InitiateCheckout", { value: precioMXN, currency: "MXN", num_items: 1 });
 
     const fbp = getCookie("_fbp");
     const fbc = getCookie("_fbc");
@@ -96,6 +99,7 @@ export default function PreviewPage() {
     }
     if (d.clientSecret) {
       setClientSecret(d.clientSecret);
+      if (d.precioMXN) setPrecioMXN(d.precioMXN);
       setCargandoPago(false);
       setTimeout(() => {
         document.getElementById("checkout-section")?.scrollIntoView({ behavior: "smooth" });
@@ -174,6 +178,7 @@ export default function PreviewPage() {
           {/* CTA encima del fade */}
           {!clientSecret && (
             <div className="relative px-5 pb-7 pt-0 text-center" style={{ zIndex: 10 }}>
+              {precioMXN < PRECIO_REGULAR_MXN && <Countdown />}
               <button
                 onClick={handleIniciarPago}
                 disabled={cargandoPago}
@@ -195,9 +200,18 @@ export default function PreviewPage() {
                 <p style={{ color: "#F5F0FF", fontSize: "17px", fontWeight: 700, marginBottom: "4px" }}>
                   {cargandoPago ? "Preparando pago..." : "Quiero saber mi lectura completa"}
                 </p>
-                <p style={{ color: "#C9A84C", fontSize: "15px", fontWeight: 600 }}>
-                  por solo $20 pesos mexicanos
-                </p>
+                {precioMXN < PRECIO_REGULAR_MXN ? (
+                  <p style={{ fontSize: "15px", fontWeight: 600 }}>
+                    <span style={{ color: "#C9A84C" }}>por solo ${precioMXN} MXN</span>{" "}
+                    <span style={{ color: "rgba(245,240,255,0.4)", textDecoration: "line-through", fontWeight: 400 }}>
+                      ${PRECIO_REGULAR_MXN} MXN
+                    </span>
+                  </p>
+                ) : (
+                  <p style={{ color: "#C9A84C", fontSize: "15px", fontWeight: 600 }}>
+                    por ${precioMXN} pesos mexicanos
+                  </p>
+                )}
               </button>
               {errorPago && <p className="mt-2 text-xs" style={{ color: "#f87171" }}>{errorPago}</p>}
               <p className="mt-3 text-xs" style={{ color: "rgba(245,240,255,0.3)" }}>
@@ -225,7 +239,7 @@ export default function PreviewPage() {
               stripe={stripePromise}
               options={{ clientSecret, appearance: STRIPE_APPEARANCE, locale: "es-419" }}
             >
-              <CheckoutForm sessionId={sessionId} />
+              <CheckoutForm sessionId={sessionId} precioMXN={precioMXN} />
             </Elements>
           </div>
         )}
@@ -235,7 +249,7 @@ export default function PreviewPage() {
           {[
             { icon: "🔒", texto: "Pago seguro" },
             { icon: "⚡", texto: "Acceso inmediato" },
-            { icon: "✨", texto: "$20 MXN" },
+            { icon: "✨", texto: `$${precioMXN} MXN` },
           ].map((g) => (
             <div key={g.texto} className="card-cosmic py-3 px-2">
               <div className="text-xl mb-1">{g.icon}</div>

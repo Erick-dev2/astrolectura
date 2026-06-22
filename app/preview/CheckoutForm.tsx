@@ -5,9 +5,10 @@ import { PaymentElement, useStripe, useElements } from "@stripe/react-stripe-js"
 
 interface Props {
   sessionId: string;
+  precioMXN: number;
 }
 
-export function CheckoutForm({ sessionId }: Props) {
+export function CheckoutForm({ sessionId, precioMXN }: Props) {
   const stripe = useStripe();
   const elements = useElements();
   const [error, setError] = useState("");
@@ -56,7 +57,7 @@ export function CheckoutForm({ sessionId }: Props) {
           transition: "all 0.2s",
         }}
       >
-        {processing ? "Procesando pago..." : "Pagar $20 MXN y revelar mi lectura"}
+        {processing ? "Procesando pago..." : `Pagar $${precioMXN} MXN y revelar mi lectura`}
       </button>
 
       <p style={{ fontSize: "11px", color: "rgba(245,240,255,0.35)", textAlign: "center", margin: 0 }}>
