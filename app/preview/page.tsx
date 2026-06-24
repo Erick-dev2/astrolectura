@@ -202,10 +202,10 @@ export default function PreviewPage() {
                 </p>
                 {precioMXN < PRECIO_REGULAR_MXN ? (
                   <p style={{ fontSize: "15px", fontWeight: 600 }}>
-                    <span style={{ color: "#C9A84C" }}>por solo ${precioMXN} MXN</span>{" "}
                     <span style={{ color: "rgba(245,240,255,0.4)", textDecoration: "line-through", fontWeight: 400 }}>
-                      ${PRECIO_REGULAR_MXN} MXN
-                    </span>
+                      $200 MXN
+                    </span>{" "}
+                    <span style={{ color: "#C9A84C" }}>${precioMXN} MXN solo por hoy</span>
                   </p>
                 ) : (
                   <p style={{ color: "#C9A84C", fontSize: "15px", fontWeight: 600 }}>
