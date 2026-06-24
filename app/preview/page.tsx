@@ -112,7 +112,8 @@ export default function PreviewPage() {
 
   return (
     <main className="min-h-screen flex flex-col items-center justify-center px-4 py-12">
-      <div className="w-full max-w-lg">
+      <Countdown />
+      <div className="w-full max-w-lg" style={{ marginTop: "36px" }}>
 
         {/* Cabecera */}
         <div className="text-center mb-6">
@@ -178,7 +179,6 @@ export default function PreviewPage() {
           {/* CTA encima del fade */}
           {!clientSecret && (
             <div className="relative px-5 pb-7 pt-0 text-center" style={{ zIndex: 10 }}>
-              {precioMXN < PRECIO_REGULAR_MXN && <Countdown />}
               <button
                 onClick={handleIniciarPago}
                 disabled={cargandoPago}
@@ -200,18 +200,12 @@ export default function PreviewPage() {
                 <p style={{ color: "#F5F0FF", fontSize: "17px", fontWeight: 700, marginBottom: "4px" }}>
                   {cargandoPago ? "Preparando pago..." : "Quiero saber mi lectura completa"}
                 </p>
-                {precioMXN < PRECIO_REGULAR_MXN ? (
-                  <p style={{ fontSize: "15px", fontWeight: 600 }}>
-                    <span style={{ color: "rgba(245,240,255,0.4)", textDecoration: "line-through", fontWeight: 400 }}>
-                      $200 MXN
-                    </span>{" "}
-                    <span style={{ color: "#C9A84C" }}>${precioMXN} MXN solo por hoy</span>
-                  </p>
-                ) : (
-                  <p style={{ color: "#C9A84C", fontSize: "15px", fontWeight: 600 }}>
-                    por ${precioMXN} pesos mexicanos
-                  </p>
-                )}
+                <p style={{ fontSize: "15px", fontWeight: 600 }}>
+                  <span style={{ color: "rgba(245,240,255,0.4)", textDecoration: "line-through", fontWeight: 400 }}>
+                    ${PRECIO_REGULAR_MXN} MXN
+                  </span>{" "}
+                  <span style={{ color: "#C9A84C" }}>${precioMXN} MXN solo por hoy</span>
+                </p>
               </button>
               {errorPago && <p className="mt-2 text-xs" style={{ color: "#f87171" }}>{errorPago}</p>}
               <p className="mt-3 text-xs" style={{ color: "rgba(245,240,255,0.3)" }}>

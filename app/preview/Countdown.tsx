@@ -1,15 +1,14 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { FECHA_AUMENTO_PRECIO } from "@/lib/pricing";
+
+const CICLO_MS = 24 * 60 * 60 * 1000;
 
 function getTiempoRestante() {
-  const diff = new Date(FECHA_AUMENTO_PRECIO).getTime() - Date.now();
-  if (diff <= 0) return null;
-
-  const horas = Math.floor(diff / (1000 * 60 * 60));
-  const minutos = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-  const segundos = Math.floor((diff % (1000 * 60)) / 1000);
+  const restante = CICLO_MS - (Date.now() % CICLO_MS);
+  const horas = Math.floor(restante / (1000 * 60 * 60));
+  const minutos = Math.floor((restante % (1000 * 60 * 60)) / (1000 * 60));
+  const segundos = Math.floor((restante % (1000 * 60)) / 1000);
   return { horas, minutos, segundos };
 }
 
@@ -21,18 +20,28 @@ export function Countdown() {
     return () => clearInterval(interval);
   }, []);
 
-  if (!tiempo) return null;
-
   const pad = (n: number) => String(n).padStart(2, "0");
 
   return (
-    <div style={{ textAlign: "center", marginBottom: "10px" }}>
-      <p style={{ fontSize: "10px", color: "rgba(245,240,255,0.45)", letterSpacing: "1.5px", marginBottom: "4px" }}>
-        PRECIO DE LANZAMIENTO TERMINA EN
-      </p>
-      <p style={{ fontSize: "20px", fontWeight: 700, color: "#C9A84C", letterSpacing: "1px", fontFamily: "monospace" }}>
+    <div
+      style={{
+        position: "fixed",
+        top: 0,
+        left: 0,
+        right: 0,
+        zIndex: 100,
+        background: "linear-gradient(135deg, #4A1C6C 0%, #2a1060 100%)",
+        borderBottom: "1px solid rgba(201,168,76,0.4)",
+        padding: "10px 16px",
+        textAlign: "center",
+      }}
+    >
+      <span style={{ color: "#F5F0FF", fontSize: "13px", fontWeight: 600 }}>
+        🔥 Oferta de lanzamiento termina en{" "}
+      </span>
+      <span style={{ color: "#C9A84C", fontSize: "14px", fontWeight: 700, fontFamily: "monospace" }}>
         {pad(tiempo.horas)}:{pad(tiempo.minutos)}:{pad(tiempo.segundos)}
-      </p>
+      </span>
     </div>
   );
 }
