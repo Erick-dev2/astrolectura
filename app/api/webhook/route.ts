@@ -74,12 +74,37 @@ export async function POST(req: NextRequest) {
       break;
     }
 
-    // Legado: payment link
     case "checkout.session.completed": {
       const session = event.data.object as Stripe.Checkout.Session;
       const sessionId = session.metadata?.sessionId ?? session.client_reference_id;
-      if (sessionId) {
-        await sql`UPDATE sesiones SET pago_completado = TRUE WHERE id = ${sessionId}`;
+      if (!sessionId) break;
+
+      await sql`
+        UPDATE sesiones
+        SET pago_completado = TRUE, stripe_session_id = ${session.id}
+        WHERE id = ${sessionId}
+      `;
+
+      await sendPurchaseEvent({
+        eventId: session.id,
+        value: (session.amount_total ?? 20000) / 100,
+        currency: (session.currency ?? "mxn").toUpperCase(),
+      });
+
+      // Crear suscripción si el pago fue con link (mode = payment) y hay customer
+      const customerId = session.customer as string | null;
+      if (session.mode === "payment" && customerId) {
+        try {
+          await stripe.subscriptions.create({
+            customer: customerId,
+            items: [{ price: PRICE_SUBSCRIPTION }],
+            trial_period_days: 1,
+            metadata: { sessionId },
+          });
+          console.log("Suscripción creada para customer:", customerId);
+        } catch (subErr) {
+          console.error("Error creando suscripción:", subErr);
+        }
       }
       break;
     }
