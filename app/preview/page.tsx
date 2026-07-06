@@ -2,9 +2,40 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
+import { loadStripe } from "@stripe/stripe-js";
+import { Elements } from "@stripe/react-stripe-js";
 import { getMesActual, getAnoActual } from "@/lib/selector";
 import { fbEvent } from "@/lib/pixel";
+import { getPrecioActualMXN } from "@/lib/pricing";
 import { Countdown } from "./Countdown";
+import { CheckoutForm } from "./CheckoutForm";
+
+const stripePromise = loadStripe(process.env.NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY!);
+
+function getCookie(name: string): string | undefined {
+  const match = document.cookie.match(new RegExp(`(?:^|; )${name}=([^;]*)`));
+  return match ? decodeURIComponent(match[1]) : undefined;
+}
+
+const STRIPE_APPEARANCE = {
+  theme: "night" as const,
+  variables: {
+    colorPrimary: "#C9A84C",
+    colorBackground: "#1a0a2e",
+    colorText: "#F5F0FF",
+    colorDanger: "#f87171",
+    fontFamily: "inherit",
+    borderRadius: "12px",
+    spacingUnit: "4px",
+  },
+  rules: {
+    ".Input": { border: "1px solid rgba(201,168,76,0.3)", padding: "12px 14px" },
+    ".Input:focus": { border: "1px solid #C9A84C", boxShadow: "none" },
+    ".Label": { color: "rgba(245,240,255,0.6)", fontSize: "12px", marginBottom: "6px" },
+    ".Tab": { border: "1px solid rgba(201,168,76,0.2)", backgroundColor: "rgba(255,255,255,0.03)" },
+    ".Tab--selected": { border: "1px solid #C9A84C", backgroundColor: "rgba(201,168,76,0.08)" },
+  },
+};
 
 interface PreviewData {
   signo: string;
@@ -25,8 +56,10 @@ export default function PreviewPage() {
   const [sessionId, setSessionId] = useState("");
   const [data, setData] = useState<PreviewData | null>(null);
   const [cargandoDatos, setCargandoDatos] = useState(true);
+  const [clientSecret, setClientSecret] = useState<string | null>(null);
   const [cargandoPago, setCargandoPago] = useState(false);
   const [errorPago, setErrorPago] = useState("");
+  const [precioMXN, setPrecioMXN] = useState(getPrecioActualMXN());
 
   const mes = getMesActual();
   const ano = getAnoActual();
@@ -48,12 +81,15 @@ export default function PreviewPage() {
     if (!sessionId) return;
     setCargandoPago(true);
     setErrorPago("");
-    fbEvent("InitiateCheckout", { value: 200, currency: "MXN", num_items: 1 });
+    fbEvent("InitiateCheckout", { value: precioMXN, currency: "MXN", num_items: 1 });
+
+    const fbp = getCookie("_fbp");
+    const fbc = getCookie("_fbc");
 
     const res = await fetch("/api/checkout", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ sessionId }),
+      body: JSON.stringify({ sessionId, fbp, fbc }),
     });
     const d = await res.json();
 
@@ -61,9 +97,17 @@ export default function PreviewPage() {
       window.location.href = d.redirect;
       return;
     }
-
-    setErrorPago(d.error ?? "Error al iniciar el pago. Inténtalo de nuevo.");
-    setCargandoPago(false);
+    if (d.clientSecret) {
+      setClientSecret(d.clientSecret);
+      if (d.precioMXN) setPrecioMXN(d.precioMXN);
+      setCargandoPago(false);
+      setTimeout(() => {
+        document.getElementById("checkout-section")?.scrollIntoView({ behavior: "smooth" });
+      }, 100);
+    } else {
+      setErrorPago(d.error ?? "Error al iniciar el pago. Inténtalo de nuevo.");
+      setCargandoPago(false);
+    }
   }
 
   return (
@@ -133,49 +177,70 @@ export default function PreviewPage() {
           }} />
 
           {/* CTA encima del fade */}
-          <div className="relative px-5 pb-7 pt-0 text-center" style={{ zIndex: 10 }}>
-            <button
-              onClick={handleIniciarPago}
-              disabled={cargandoPago}
-              style={{
-                width: "100%",
-                padding: "16px 20px",
-                borderRadius: "16px",
-                border: "1px solid rgba(201,168,76,0.6)",
-                background: "linear-gradient(135deg, rgba(201,168,76,0.15) 0%, rgba(201,168,76,0.08) 100%)",
-                backdropFilter: "blur(8px)",
-                cursor: cargandoPago ? "not-allowed" : "pointer",
-                opacity: cargandoPago ? 0.6 : 1,
-                transition: "all 0.2s",
-              }}
-            >
-              <p style={{ color: "#C9A84C", fontSize: "11px", fontWeight: 600, letterSpacing: "3px", marginBottom: "6px" }}>
-                🔮 LECTURA COMPLETA
+          {!clientSecret && (
+            <div className="relative px-5 pb-7 pt-0 text-center" style={{ zIndex: 10 }}>
+              <button
+                onClick={handleIniciarPago}
+                disabled={cargandoPago}
+                style={{
+                  width: "100%",
+                  padding: "16px 20px",
+                  borderRadius: "16px",
+                  border: "1px solid rgba(201,168,76,0.6)",
+                  background: "linear-gradient(135deg, rgba(201,168,76,0.15) 0%, rgba(201,168,76,0.08) 100%)",
+                  backdropFilter: "blur(8px)",
+                  cursor: cargandoPago ? "not-allowed" : "pointer",
+                  opacity: cargandoPago ? 0.6 : 1,
+                  transition: "all 0.2s",
+                }}
+              >
+                <p style={{ color: "#C9A84C", fontSize: "11px", fontWeight: 600, letterSpacing: "3px", marginBottom: "6px" }}>
+                  🔮 LECTURA COMPLETA
+                </p>
+                <p style={{ color: "#F5F0FF", fontSize: "17px", fontWeight: 700, marginBottom: "4px" }}>
+                  {cargandoPago ? "Preparando pago..." : "Quiero saber mi lectura completa"}
+                </p>
+                <p style={{ color: "#C9A84C", fontSize: "15px", fontWeight: 600 }}>
+                  ${precioMXN} MXN
+                </p>
+              </button>
+              {errorPago && <p className="mt-2 text-xs" style={{ color: "#f87171" }}>{errorPago}</p>}
+              <p className="mt-3 text-xs" style={{ color: "rgba(245,240,255,0.3)" }}>
+                Al continuar aceptas los{" "}
+                <a href="/terminos" target="_blank" style={{ color: "#C9A84C", textDecoration: "underline" }}>
+                  términos y condiciones
+                </a>
+                .
               </p>
-              <p style={{ color: "#F5F0FF", fontSize: "17px", fontWeight: 700, marginBottom: "4px" }}>
-                {cargandoPago ? "Preparando pago..." : "Quiero saber mi lectura completa"}
-              </p>
-              <p style={{ color: "#C9A84C", fontSize: "15px", fontWeight: 600 }}>
-                $200 MXN
-              </p>
-            </button>
-            {errorPago && <p className="mt-2 text-xs" style={{ color: "#f87171" }}>{errorPago}</p>}
-            <p className="mt-3 text-xs" style={{ color: "rgba(245,240,255,0.3)" }}>
-              Al continuar aceptas los{" "}
-              <a href="/terminos" target="_blank" style={{ color: "#C9A84C", textDecoration: "underline" }}>
-                términos y condiciones
-              </a>
-              .
-            </p>
-          </div>
+            </div>
+          )}
         </div>
+
+        {/* Formulario de pago inline */}
+        {clientSecret && (
+          <div
+            id="checkout-section"
+            className="card-cosmic p-6 mb-5"
+            style={{ border: "1px solid rgba(201,168,76,0.4)" }}
+          >
+            <p className="text-sm font-semibold mb-4 text-center" style={{ color: "#C9A84C" }}>
+              🔮 Introduce tus datos de pago
+            </p>
+            <Elements
+              stripe={stripePromise}
+              options={{ clientSecret, appearance: STRIPE_APPEARANCE, locale: "es-419" }}
+            >
+              <CheckoutForm sessionId={sessionId} precioMXN={precioMXN} />
+            </Elements>
+          </div>
+        )}
 
         {/* Garantías */}
         <div className="grid grid-cols-3 gap-3 text-center">
           {[
             { icon: "🔒", texto: "Pago seguro" },
             { icon: "⚡", texto: "Acceso inmediato" },
-            { icon: "✨", texto: "$200 MXN" },
+            { icon: "✨", texto: `$${precioMXN} MXN` },
           ].map((g) => (
             <div key={g.texto} className="card-cosmic py-3 px-2">
               <div className="text-xl mb-1">{g.icon}</div>
