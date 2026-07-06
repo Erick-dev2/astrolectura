@@ -62,7 +62,7 @@ export async function POST(req: NextRequest) {
           await stripe.subscriptions.create({
             customer: customerId,
             items: [{ price: PRICE_SUBSCRIPTION }],
-            trial_period_days: 1,
+            trial_period_days: 30,
             default_payment_method: paymentMethodId,
             metadata: { sessionId: sessionId ?? "" },
           });
